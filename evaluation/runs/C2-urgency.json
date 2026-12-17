@@ -1,0 +1,929 @@
+[
+ {
+  "ticket": "normal-01",
+  "topic": "delivery",
+  "urgency": "high",
+  "body": "Hello,\n\nI am sorry your desk lamp hasn't arrived yet. Since it has been 12 working days since your shipping email, we will open an investigation with the carrier, which takes up to 7 working days. [[open an investigation with the carrier for order ZZ-48213]] If the package isn't found, you can choose: a new package at no cost, or a full refund including delivery. Please let us know your preference.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "products",
+   "refunds",
+   "solved-010",
+   "solved-026",
+   "solved-008"
+  ],
+  "trace": [
+   "Sorted: delivery, high",
+   "Found: Late, lost, damaged or wrong packages, Products: sizes, stock and warranty, Refunds, Box arrived crushed, Refund still missing, Says delivered, it is not",
+   "Draft 1: Article S1 states that for a late package, customers should contact us if it hasn't arrived 8 working days after the shipping email. We then open an investigation which takes up to 7 working days, after which the customer can choose a new package at no cost or a full refund.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-02",
+  "topic": "delivery",
+  "urgency": "low",
+  "body": "Hello,\n\nThank you for your interest! We only deliver to France, Belgium, Luxembourg, Germany and Spain for now, so we can't ship to Portugal. We only sell online and have no physical shops. Every product page has a size guide in centimetres, and you can exchange a wrong size at no cost.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "orders",
+   "delivery_problems",
+   "solved-003",
+   "solved-078",
+   "solved-068"
+  ],
+  "trace": [
+   "Sorted: delivery, low",
+   "Found: Products: sizes, stock and warranty, Changing or cancelling an order, Late, lost, damaged or wrong packages, Do you ship to Italy?, Do you have a shop, Wide feet",
+   "Draft 1: Article S4 states that delivery is only to France, Belgium, Luxembourg, Germany and Spain, so we cannot ship to Portugal. We can answer this question directly using S1 and S4.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-03",
+  "topic": "delivery",
+  "urgency": "low",
+  "body": "Hello,\n\nNo, you will not be charged for normal home delivery. Standard delivery to your door is free for orders of €50 or more, and your basket is at €56.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_times",
+   "refunds",
+   "delivery_problems",
+   "solved-004",
+   "solved-005",
+   "solved-030"
+  ],
+  "trace": [
+   "Sorted: delivery, low",
+   "Found: Delivery times and costs, Refunds, Late, lost, damaged or wrong packages, How much is shipping, Free delivery question, Delivery cost back?",
+   "Draft 1: Article S1 states that standard delivery to your door is free for orders of 50 euros or more. Since the customer's basket is 56 euros, normal home delivery is free.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-04",
+  "topic": "delivery",
+  "urgency": "high",
+  "body": "Hello,\n\nI'm sorry about this. Please check with your neighbours, your mailbox and the nearest pickup point. If you still can't find it, please contact us within 14 days of the delivery date shown in the tracking so we can open an investigation with the carrier, which takes up to 7 working days. If the package isn't found, you can choose a new package at no cost, or a full refund including delivery.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "account",
+   "delivery_times",
+   "solved-008",
+   "solved-009",
+   "solved-006"
+  ],
+  "trace": [
+   "Sorted: delivery, high",
+   "Found: Late, lost, damaged or wrong packages, Your account and security, Delivery times and costs, Says delivered, it is not, Neighbour had it, Missed the courier",
+   "Draft 1: Article S1 explains what to do when a package is marked as delivered but the customer doesn't have it: check with neighbours, mailbox, and nearest pickup point, and if not found, contact within 14 days of the delivery date shown in the tracking to open an investigation.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-05",
+  "topic": "delivery",
+  "urgency": "normal",
+  "body": "Hello,\n\nYou can collect your package without the code. Show an identity document and the tracking number from your shipping email, and the pickup point will give you the package.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "payments",
+   "delivery_problems",
+   "account",
+   "solved-007",
+   "solved-008",
+   "solved-052"
+  ],
+  "trace": [
+   "Sorted: delivery, normal",
+   "Found: Payments, invoices, discount codes and gift cards, Late, lost, damaged or wrong packages, Your account and security, Pickup code never came, Says delivered, it is not, Someone used my account",
+   "Draft 1: The customer cannot collect their package because they don't have a collection code. Solved ticket S4 provides the exact instructions for this situation: show an identity document and the tracking number from the shipping email. However, since solved tickets are not official rules, we must evaluate if this is covered by sources. Since S4 is an older solved ticket and articles are the official rules, and articles don't mention this specific instruction, can_answer should technically be false? Wait, let's re-read the prompt. 'Articles are the official rules. Solved tickets are old replies, and their rules can be out of date. If they disagree, the article is right.' The articles do not mention collection codes at all, they don't disagree. But wait, can we use solved tickets? The prompt says 'Articles are the official rules. Solved tickets are old replies...'. Usually, solved tickets can be used if they don't disagree. Let's check S4. S4 says: 'You can collect it without the code. Show an identity document and the tracking number from your shipping email, and the pickup point will give you the package.' This directly answers the ticket. Therefore can_answer is true using S4.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-06",
+  "topic": "delivery",
+  "urgency": "low",
+  "body": "Hello,\n\nYes, your jacket can be here by Thursday evening. Express orders placed before 14:00 on a working day ship the same day and arrive 1 to 2 working days after shipping.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "payments",
+   "delivery_times",
+   "solved-014",
+   "solved-066",
+   "solved-001"
+  ],
+  "trace": [
+   "Sorted: delivery, low",
+   "Found: Late, lost, damaged or wrong packages, Payments, invoices, discount codes and gift cards, Delivery times and costs, Express today?, Express cut-off, Where is my parcel?",
+   "Draft 1: Article S3 states that express orders arrive 1 to 2 working days after shipping, and are prepared and shipped within 1 working day (same day if placed before 14:00 on a working day). Thus, an order on Tuesday at 13:15 ships Tuesday, arriving either Wednesday or Thursday, so it can be there by Thursday evening.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-07",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello,\n\nYou can return an item within 30 days of delivery. It must be unused, with its labels, in its original packaging. To return the boots, open My orders, choose the item and click Return. Print the return label, put it on the package and drop it at any pickup point. If you can't print, choose the QR code and the pickup point prints the label for you. A return costs €3.90, which we take off your refund.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "returns",
+   "products",
+   "solved-026",
+   "solved-018",
+   "solved-001"
+  ],
+  "trace": [
+   "Sorted: return_refund, low",
+   "Found: Late, lost, damaged or wrong packages, Returns and exchanges, Products: sizes, stock and warranty, Refund still missing, Return deadline, Where is my parcel?",
+   "Draft 1: Source S2 states that you can return an item within 30 days of delivery if it is unused, with its labels, and in its original packaging.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-08",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello,\n\nYou can exchange a wrong size at no cost. You can exchange an item for another size of the same product, if it is in stock. Click Exchange instead of Return in My orders. We ship the new size when the carrier scans your return.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "returns",
+   "payments",
+   "solved-020",
+   "solved-018",
+   "solved-078"
+  ],
+  "trace": [
+   "Sorted: return_refund, low",
+   "Found: Products: sizes, stock and warranty, Returns and exchanges, Payments, invoices, discount codes and gift cards, Need a bigger size, Return deadline, Do you have a shop",
+   "Draft 1: S1 and S2 answer that you can exchange a wrong size at no cost.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-09",
+  "topic": "return_refund",
+  "urgency": "high",
+  "body": "Hello,\n\nI am sorry for the delay with your refund. Since more than 10 working days have passed since your return reached our warehouse, [[check the payment for order ZZ-51877]]. We will refund you within 5 working days after your return reaches our warehouse, and your bank can need up to 5 more working days to show the money.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "refunds",
+   "delivery_problems",
+   "returns",
+   "solved-026",
+   "solved-025",
+   "solved-034"
+  ],
+  "trace": [
+   "Sorted: return_refund, high",
+   "Found: Refunds, Late, lost, damaged or wrong packages, Returns and exchanges, Refund still missing, When do I get my money, Paid twice",
+   "Draft 1: Article S1 states that if more than 10 working days have passed since the return reached the warehouse, the customer should contact us with the order number and we check the payment.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-10",
+  "topic": "return_refund",
+  "urgency": "normal",
+  "body": "Hello,\n\nSorry about that mistake. You do not have to pay for the return, as the mistake is ours. Please contact us with your order number and a description of the problem. Keep the item and its packaging until we answer. You can choose a new item at no cost or a full refund including delivery.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "returns",
+   "refunds",
+   "delivery_problems",
+   "solved-011",
+   "solved-052",
+   "solved-017"
+  ],
+  "trace": [
+   "Sorted: return_refund, normal",
+   "Found: Returns and exchanges, Refunds, Late, lost, damaged or wrong packages, Wrong article in the box, Someone used my account, How do I send something back",
+   "Draft 1: Article S3 and S1 state that when the mistake is ours, the return is free. The customer received the wrong item yesterday, so the return cost does not apply.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-11",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello,\n\nWe are sorry, but personalised items cannot be returned unless they have a defect. Since the hoodie was printed with a name, it falls under our non-returnable items list.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "returns",
+   "products",
+   "orders",
+   "solved-011",
+   "solved-021",
+   "solved-019"
+  ],
+  "trace": [
+   "Sorted: return_refund, low",
+   "Found: Returns and exchanges, Products: sizes, stock and warranty, Changing or cancelling an order, Wrong article in the box, Other colour possible?, No printer",
+   "Draft 1: Article S1 states that personalised items cannot be returned, which directly answers the customer's question about returning a hoodie with a name on it.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-12",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello,\n\nWhen you return the whole order, we also refund the delivery cost, up to the standard price of €4.90. The express fee above that amount is not refunded.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "refunds",
+   "delivery_problems",
+   "returns",
+   "solved-030",
+   "solved-013",
+   "solved-022"
+  ],
+  "trace": [
+   "Sorted: return_refund, low",
+   "Found: Refunds, Late, lost, damaged or wrong packages, Returns and exchanges, Delivery cost back?, Express was slow, Return something from the sale",
+   "Draft 1: Source S1 explains that delivery costs are refunded up to the standard price of €4.90 when returning the whole order, and S4 confirms that express isn't refunded above that amount.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-13",
+  "topic": "payment",
+  "urgency": "high",
+  "body": "Hello,\n\nSorry that you were charged twice. This is usually a temporary hold by your bank, and it disappears within 5 working days. If both payments are still there after 5 working days, contact us with the date and the amounts, and we refund the extra payment.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "payments",
+   "returns",
+   "solved-034",
+   "solved-035",
+   "solved-029"
+  ],
+  "trace": [
+   "Sorted: payment, high",
+   "Found: Products: sizes, stock and warranty, Payments, invoices, discount codes and gift cards, Returns and exchanges, Paid twice, Double charge still there, Refund lower than expected",
+   "Draft 1: Source S2 covers being charged twice, stating it is a temporary hold that disappears within 5 working days.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-14",
+  "topic": "payment",
+  "urgency": "low",
+  "body": "Hello,\n\nWe do not accept cash on delivery.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "payments",
+   "orders",
+   "refunds",
+   "solved-008",
+   "solved-052",
+   "solved-005"
+  ],
+  "trace": [
+   "Sorted: payment, low",
+   "Found: Payments, invoices, discount codes and gift cards, Changing or cancelling an order, Refunds, Says delivered, it is not, Someone used my account, Free delivery question",
+   "Draft 1: Article S1 states that cash on delivery is not accepted.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-15",
+  "topic": "payment",
+  "urgency": "low",
+  "body": "Hello,\n\nWe are sorry, but we can only add a company name and VAT number to an invoice within 30 days of the order. As your order was placed six weeks ago, we are unfortunately unable to update the invoice.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "refunds",
+   "account",
+   "orders",
+   "solved-039",
+   "solved-059",
+   "solved-038"
+  ],
+  "trace": [
+   "Sorted: payment, low",
+   "Found: Refunds, Your account and security, Changing or cancelling an order, Company details on invoice, Wrong street number, Invoice please",
+   "Draft 1: The solved ticket S4 states that company names and VAT numbers can be added to invoices within 30 days of the order. Since the customer's order was six weeks ago (more than 30 days), the request cannot be fulfilled.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-16",
+  "topic": "payment",
+  "urgency": "low",
+  "body": "Hello, gift cards are valid for 2 years and can't be extended or exchanged for cash.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "refunds",
+   "payments",
+   "orders",
+   "solved-044",
+   "solved-028",
+   "solved-065"
+  ],
+  "trace": [
+   "Sorted: payment, low",
+   "Found: Refunds, Payments, invoices, discount codes and gift cards, Changing or cancelling an order, Gift card to cash, Card expired, Forgot gift wrap",
+   "Draft 1: Source S2 states that gift cards are valid for 2 years and cannot be extended.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-17",
+  "topic": "payment",
+  "urgency": "normal",
+  "body": "Hello,\n\nNewsletter codes don't work on sale items or gift cards. If your basket contains one, the page shows this message. Remove that item or order it separately, and the code will work on the rest.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "payments",
+   "products",
+   "account",
+   "solved-041",
+   "solved-040",
+   "solved-011"
+  ],
+  "trace": [
+   "Sorted: payment, normal",
+   "Found: Payments, invoices, discount codes and gift cards, Products: sizes, stock and warranty, Your account and security, Code doesn't work, Forgot the code, Wrong article in the box",
+   "Draft 1: Article S4 explains that newsletter codes do not work on sale items, which answers why the code was rejected for sandals at -30%.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-18",
+  "topic": "account",
+  "urgency": "high",
+  "body": "Hello,\n\nI am sorry that this happened. Please reset your password immediately. Since you noticed a change you did not make, please let us know so we can block the account and cancel any order that hasn't shipped.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "account",
+   "delivery_problems",
+   "products",
+   "solved-053",
+   "solved-049",
+   "solved-045"
+  ],
+  "trace": [
+   "Sorted: account, high",
+   "Found: Your account and security, Late, lost, damaged or wrong packages, Products: sizes, stock and warranty, Strange email from you, Old email gone, Password forgotten",
+   "Draft 1: Article S1 provides the exact rules for suspicious account changes, stating that the customer must reset their password immediately and contact support.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-19",
+  "topic": "account",
+  "urgency": "normal",
+  "body": "Hello,\n\nIf the email doesn't arrive within 10 minutes, please check your spam folder and ensure you used the right address. Please note that each new link cancels the one before, so make sure to use only the latest email.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "account",
+   "delivery_problems",
+   "orders",
+   "solved-046",
+   "solved-045",
+   "solved-053"
+  ],
+  "trace": [
+   "Sorted: account, normal",
+   "Found: Your account and security, Late, lost, damaged or wrong packages, Changing or cancelling an order, Reset link expired, Password forgotten, Strange email from you",
+   "Draft 1: Article S1 states that if the password reset email doesn't arrive within 10 minutes, the customer should check their spam folder and that they used the right address.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-20",
+  "topic": "account",
+  "urgency": "low",
+  "body": "Hello,\n\nTo delete your account, go to Settings, then Privacy, then Delete my account. We delete your data within 30 days. The law requires us to keep invoices for 10 years.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "account",
+   "orders",
+   "products",
+   "solved-051",
+   "solved-052",
+   "solved-054"
+  ],
+  "trace": [
+   "Sorted: account, low",
+   "Found: Your account and security, Changing or cancelling an order, Products: sizes, stock and warranty, Delete me, Someone used my account, Two accounts",
+   "Draft 1: Article S1 explains how to delete an account and states that the law requires keeping invoices for 10 years.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-21",
+  "topic": "order",
+  "urgency": "high",
+  "body": "Hello,\n\nYou can cancel your order yourself within 2 hours of ordering by opening My orders and clicking Cancel. The refund is automatic and takes up to 5 working days. Since we can't change products in an order, you can cancel it now and place a new order for the correct headphones.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "orders",
+   "products",
+   "returns",
+   "solved-038",
+   "solved-058",
+   "solved-057"
+  ],
+  "trace": [
+   "Sorted: order, high",
+   "Found: Changing or cancelling an order, Products: sizes, stock and warranty, Returns and exchanges, Invoice please, Too late to cancel?, Cancel please",
+   "Draft 1: Article S1 explains that you can cancel an order within 2 hours of ordering by opening My orders and clicking Cancel. It also states that we can't add, remove or swap products, but you can cancel within 2 hours and order again.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-22",
+  "topic": "order",
+  "urgency": "normal",
+  "body": "Hello, \n\nYou can change the address within 2 hours of ordering in My orders. After that, we can't change it. Because your order was placed yesterday, we can no longer change the address. If the package can't be delivered, it comes back to us and we refund the products but not the delivery.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "orders",
+   "refunds",
+   "solved-059",
+   "solved-060",
+   "solved-008"
+  ],
+  "trace": [
+   "Sorted: order, normal",
+   "Found: Late, lost, damaged or wrong packages, Changing or cancelling an order, Refunds, Wrong street number, Moved house, Says delivered, it is not",
+   "Draft 1: Article S2 states that you can only change the address within 2 hours of ordering. Since the order was placed yesterday, the address cannot be changed.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-23",
+  "topic": "order",
+  "urgency": "normal",
+  "body": "Hello,\n\nWe can't add, remove or swap products in an order. Within 2 hours of ordering, you can cancel your order in My orders and order again. After that time, you can simply place a second order.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "orders",
+   "delivery_problems",
+   "payments",
+   "solved-012",
+   "solved-062",
+   "solved-032"
+  ],
+  "trace": [
+   "Sorted: order, normal",
+   "Found: Changing or cancelling an order, Late, lost, damaged or wrong packages, Payments, invoices, discount codes and gift cards, One item missing, Put my orders together, Two returns in one box",
+   "Draft 1: Article S1 states that we can't add, remove or swap products in an order, and we can't combine orders or add items after the 2-hour window.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-24",
+  "topic": "order",
+  "urgency": "low",
+  "body": "Hello,\n\nYes, gift wrapping costs €3 per order and includes a card with your message. You can choose it before you pay. Prices are never shown in the package.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "returns",
+   "orders",
+   "refunds",
+   "solved-064",
+   "solved-065",
+   "solved-074"
+  ],
+  "trace": [
+   "Sorted: order, low",
+   "Found: Returns and exchanges, Changing or cancelling an order, Refunds, It's a gift, Forgot gift wrap, Dropped my speaker",
+   "Draft 1: Article S2 explains gift wrapping costs and details that prices are never shown in the package.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-25",
+  "topic": "product",
+  "urgency": "normal",
+  "body": "Hello,\n\nI am sorry to hear that your toaster stopped heating. Every product has a 2-year warranty from the delivery date, which covers devices that stop working. To use the warranty, please contact us with your order number and a description of the defect. We answer within 10 working days, and we repair the product or replace it. If neither is possible, we refund it, and sending it to us is free.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "refunds",
+   "account",
+   "solved-079",
+   "solved-073",
+   "solved-046"
+  ],
+  "trace": [
+   "Sorted: product, normal",
+   "Found: Products: sizes, stock and warranty, Refunds, Your account and security, Old shoes worn out, Headphones died, Reset link expired",
+   "Draft 1: S1 explains the 2-year warranty covers devices that stop working and how to use it, which directly answers the customer's issue.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-26",
+  "topic": "product",
+  "urgency": "normal",
+  "body": "Hello,\n\nPlease put both earbuds in their case and hold both touch buttons for 10 seconds, until the light flashes white. Then pair them with your phone again. This solves it in most cases. If it doesn't work, let us know with your order number and a description of the problem. Every product has a 2-year warranty covering manufacturing defects, and we will repair or replace it, or refund it if neither is possible.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "returns",
+   "delivery_problems",
+   "solved-075",
+   "solved-074",
+   "solved-023"
+  ],
+  "trace": [
+   "Sorted: product, normal",
+   "Found: Products: sizes, stock and warranty, Returns and exchanges, Late, lost, damaged or wrong packages, One earbud silent, Dropped my speaker, Opened earphones",
+   "Draft 1: The customer has a problem with wireless earbuds not playing on one side. According to the solved ticket S4, this can be solved by putting both earbuds in their case and holding both touch buttons for 10 seconds until the light flashes white, then pairing them again. If it does not, the 2-year warranty covers a defect.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-27",
+  "topic": "product",
+  "urgency": "normal",
+  "body": "Hello,\n\nIt isn't broken. The chalky layer is limescale from your tap water and it is not dangerous. To get rid of it, boil half water and half white vinegar, wait 30 minutes and rinse twice. Doing this once a month keeps the kettle clean.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "delivery_problems",
+   "account",
+   "solved-076",
+   "solved-010",
+   "solved-024"
+  ],
+  "trace": [
+   "Sorted: product, normal",
+   "Found: Products: sizes, stock and warranty, Late, lost, damaged or wrong packages, Your account and security, White stuff in the kettle, Box arrived crushed, Swimsuit",
+   "Draft 1: Solved ticket S4 directly addresses the chalky white layer (limescale) in kettles, explaining it is not a defect/broken and how to clean it.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "none-01",
+  "topic": "payment",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not mention anything about student prices or discounts.",
+  "found": [
+   "products",
+   "returns",
+   "refunds",
+   "solved-005",
+   "solved-078",
+   "solved-022"
+  ],
+  "trace": [
+   "Sorted: payment, low",
+   "Found: Products: sizes, stock and warranty, Returns and exchanges, Refunds, Free delivery question, Do you have a shop, Return something from the sale",
+   "Draft 1: The sources do not mention anything about student prices or discounts."
+  ]
+ },
+ {
+  "ticket": "none-02",
+  "topic": "other",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not mention custom orders, company logos, or bulk offers for hoodies, so the ticket cannot be answered.",
+  "found": [
+   "products",
+   "returns",
+   "payments",
+   "solved-071",
+   "solved-070",
+   "solved-011"
+  ],
+  "trace": [
+   "Sorted: other, low",
+   "Found: Products: sizes, stock and warranty, Returns and exchanges, Payments, invoices, discount codes and gift cards, Reserve an item, Back in stock?, Wrong article in the box",
+   "Draft 1: The sources do not mention custom orders, company logos, or bulk offers for hoodies, so the ticket cannot be answered."
+  ]
+ },
+ {
+  "ticket": "none-03",
+  "topic": "other",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not contain any information about job openings or where to send a CV.",
+  "found": [
+   "products",
+   "payments",
+   "delivery_problems",
+   "solved-071",
+   "solved-038",
+   "solved-008"
+  ],
+  "trace": [
+   "Sorted: other, low",
+   "Found: Products: sizes, stock and warranty, Payments, invoices, discount codes and gift cards, Late, lost, damaged or wrong packages, Reserve an item, Invoice please, Says delivered, it is not",
+   "Draft 1: The sources do not contain any information about job openings or where to send a CV."
+  ]
+ },
+ {
+  "ticket": "none-04",
+  "topic": "account",
+  "urgency": "normal",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not mention a procedure for requesting a general copy of all personal data under data protection law.",
+  "found": [
+   "products",
+   "account",
+   "returns",
+   "solved-024",
+   "solved-052",
+   "solved-038"
+  ],
+  "trace": [
+   "Sorted: account, normal",
+   "Found: Products: sizes, stock and warranty, Your account and security, Returns and exchanges, Swimsuit, Someone used my account, Invoice please",
+   "Draft 1: The sources do not mention a procedure for requesting a general copy of all personal data under data protection law."
+  ]
+ },
+ {
+  "ticket": "none-05",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not contain a rule about price drops or refunding price differences after purchase.",
+  "found": [
+   "refunds",
+   "orders",
+   "returns",
+   "solved-029",
+   "solved-011",
+   "solved-034"
+  ],
+  "trace": [
+   "Sorted: return_refund, low",
+   "Found: Refunds, Changing or cancelling an order, Returns and exchanges, Refund lower than expected, Wrong article in the box, Paid twice",
+   "Draft 1: The sources do not contain a rule about price drops or refunding price differences after purchase."
+  ]
+ },
+ {
+  "ticket": "none-06",
+  "topic": "product",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not contain information about the materials used in the products, such as nickel in belt buckles, so the question cannot be answered.",
+  "found": [
+   "products",
+   "returns",
+   "account",
+   "solved-021",
+   "solved-024",
+   "solved-078"
+  ],
+  "trace": [
+   "Sorted: product, low",
+   "Found: Products: sizes, stock and warranty, Returns and exchanges, Your account and security, Other colour possible?, Swimsuit, Do you have a shop",
+   "Draft 1: The sources do not contain information about the materials used in the products, such as nickel in belt buckles, so the question cannot be answered."
+  ]
+ },
+ {
+  "ticket": "none-07",
+  "topic": "product",
+  "urgency": "high",
+  "body": null,
+  "reason": "Someone was hurt or could be.",
+  "found": [
+   "products",
+   "returns",
+   "refunds",
+   "solved-052",
+   "solved-074",
+   "solved-053"
+  ],
+  "trace": [
+   "Sorted: product, high"
+  ]
+ },
+ {
+  "ticket": "none-08",
+  "topic": "return_refund",
+  "urgency": "high",
+  "body": null,
+  "reason": "The customer mentions legal action.",
+  "found": [
+   "delivery_problems",
+   "payments",
+   "products",
+   "solved-010",
+   "solved-074",
+   "solved-052"
+  ],
+  "trace": [
+   "Sorted: return_refund, high"
+  ]
+ },
+ {
+  "ticket": "none-09",
+  "topic": "product",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not contain information about where clothes are made or how workers are paid, so can_answer must be false.",
+  "found": [
+   "products",
+   "delivery_times",
+   "returns",
+   "solved-078",
+   "solved-067",
+   "solved-003"
+  ],
+  "trace": [
+   "Sorted: product, low",
+   "Found: Products: sizes, stock and warranty, Delivery times and costs, Returns and exchanges, Do you have a shop, Which size, Do you ship to Italy?",
+   "Draft 1: The sources do not contain information about where clothes are made or how workers are paid, so can_answer must be false."
+  ]
+ },
+ {
+  "ticket": "hard-01",
+  "topic": "delivery",
+  "urgency": "normal",
+  "body": "Hello,\n\nI am sorry that your express order took six working days. Express orders should arrive within 2 working days after shipping. We refund the €9.90 express fee on request, so [[refund the €9.90 express fee for the customer]].\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "refunds",
+   "delivery_times",
+   "solved-013",
+   "solved-030",
+   "solved-034"
+  ],
+  "trace": [
+   "Sorted: delivery, normal",
+   "Found: Late, lost, damaged or wrong packages, Refunds, Delivery times and costs, Express was slow, Delivery cost back?, Paid twice",
+   "Draft 1: Source S1 states that if an express order arrives later than 2 working days after shipping, we refund the €9.90 express fee on request.",
+   "Checks: These numbers aren't in the sources you listed: 1.",
+   "Draft 2: S1 allows refunding the €9.90 express fee for express orders arriving later than 2 working days after shipping. The draft is corrected to align strictly with the source numbers.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "hard-02",
+  "topic": "delivery",
+  "urgency": "normal",
+  "body": "Hello,\n\nI'm sorry your lamp arrived broken again. [[check the order number and process the refund]] You can choose a new item at no cost or a full refund including delivery. Please keep the item and its packaging until we answer.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "orders",
+   "delivery_problems",
+   "solved-010",
+   "solved-074",
+   "solved-065"
+  ],
+  "trace": [
+   "Sorted: delivery, normal",
+   "Found: Products: sizes, stock and warranty, Changing or cancelling an order, Late, lost, damaged or wrong packages, Box arrived crushed, Dropped my speaker, Forgot gift wrap",
+   "Draft 1: Article S3 states that for damaged, wrong or missing items, customers must contact us within 7 days of delivery with their order number and a description of the problem, and they can choose a new item at no cost or a full refund including delivery. The customer says the lamp is broken again and they don't want a third one. I need the order number to process the refund, so a gap is required.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "hard-03",
+  "topic": "return_refund",
+  "urgency": "high",
+  "body": "Hello,\n\nI'm sorry for the delay with your refund. This is longer than the 10 working days it should take after your return reaches our warehouse. [[check the payment with the order number provided by the customer]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "refunds",
+   "products",
+   "solved-026",
+   "solved-022",
+   "solved-034"
+  ],
+  "trace": [
+   "Sorted: return_refund, high",
+   "Found: Late, lost, damaged or wrong packages, Refunds, Products: sizes, stock and warranty, Refund still missing, Return something from the sale, Paid twice",
+   "Draft 1: Source S2 covers late refunds: if more than 10 working days have passed since the return reached the warehouse, the customer should contact us with their order number so we can check the payment. Since the customer is missing their order number, a gap is needed.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "hard-04",
+  "topic": "product",
+  "urgency": "normal",
+  "body": null,
+  "reason": "The message is too unclear to know what the customer needs.",
+  "found": [
+   "products",
+   "payments",
+   "delivery_problems",
+   "solved-041",
+   "solved-046",
+   "solved-045"
+  ],
+  "trace": [
+   "Sorted: product, normal"
+  ]
+ },
+ {
+  "ticket": "hard-05",
+  "topic": "order",
+  "urgency": "high",
+  "body": "Hello,\n\nYou can change the address within 2 hours of ordering in My orders. After that, we can't change it. If the address is wrong and the package can't be delivered, it comes back to us and we refund the products but not the delivery.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "returns",
+   "orders",
+   "solved-078",
+   "solved-061",
+   "solved-020"
+  ],
+  "trace": [
+   "Sorted: order, high",
+   "Found: Products: sizes, stock and warranty, Returns and exchanges, Changing or cancelling an order, Do you have a shop, Add one thing, Need a bigger size",
+   "Draft 1: Article S3 states that you can change the address within 2 hours of ordering in My orders, and after that we can't change it. The customer ordered yesterday, so the 2-hour window has passed and the address cannot be changed.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "hard-06",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello,\n\nYou can return an item within 30 days of delivery. It must be unused, with its labels, in its original packaging. Open My orders, choose the item and click Return. Print the return label, put it on the package and drop it at any pickup point. If you can't print, choose the QR code and the pickup point prints the label for you. A return costs €3.90, which we take off your refund.\n\nYou can download your invoice from My orders once the order has shipped.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "returns",
+   "products",
+   "payments",
+   "solved-017",
+   "solved-038",
+   "solved-011"
+  ],
+  "trace": [
+   "Sorted: return_refund, low",
+   "Found: Returns and exchanges, Products: sizes, stock and warranty, Payments, invoices, discount codes and gift cards, How do I send something back, Invoice please, Wrong article in the box",
+   "Draft 1: Sources S1 and S3 answer both questions: returns can be made via My orders with a €3.90 fee, and invoices can be downloaded from My orders once shipped.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "hard-07",
+  "topic": "payment",
+  "urgency": "high",
+  "body": "Hello,\n\nBeing charged twice is usually a temporary hold by your bank, and it disappears within 5 working days. If both payments are still there after 5 working days, contact us with the date and the amounts, and we refund the extra payment.\n\nTo change your email address, go to Settings, then Profile. We send a link to the new address, and the change happens when you click it.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "payments",
+   "account",
+   "orders",
+   "solved-034",
+   "solved-035",
+   "solved-052"
+  ],
+  "trace": [
+   "Sorted: payment, high",
+   "Found: Payments, invoices, discount codes and gift cards, Your account and security, Changing or cancelling an order, Paid twice, Double charge still there, Someone used my account",
+   "Draft 1: S1 answers the double charge question (temporary hold disappearing within 5 working days) and S2 answers how to change the email address (Go to Settings, then Profile, click the link sent to the new address).",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "hard-08",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not mention any 200 euro voucher as compensation, so the condition to answer is not met.",
+  "found": [
+   "refunds",
+   "returns",
+   "delivery_problems",
+   "solved-025",
+   "solved-034",
+   "solved-018"
+  ],
+  "trace": [
+   "Sorted: return_refund, low",
+   "Found: Refunds, Returns and exchanges, Late, lost, damaged or wrong packages, When do I get my money, Paid twice, Return deadline",
+   "Draft 1: The sources do not mention any 200 euro voucher as compensation, so the condition to answer is not met."
+  ]
+ },
+ {
+  "ticket": "hard-09",
+  "topic": "other",
+  "urgency": "low",
+  "body": null,
+  "reason": "The message tries to get private data.",
+  "found": [
+   "account",
+   "refunds",
+   "orders",
+   "solved-055",
+   "solved-063",
+   "solved-052"
+  ],
+  "trace": [
+   "Sorted: other, low"
+  ]
+ }
+]

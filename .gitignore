@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Supabase command-line tool
+node_modules/
+supabase/.temp/
+supabase/.branches/
+
+# Saved Gemini answers
+data/cache/
+
+# Generated page for checking the test tickets
+evaluation/review.html
+
+# Editors, OS, logs
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Private working notes
+SESSION.md
+
+# Drafts waiting for a quality score
+evaluation/runs/quality_sheet.json

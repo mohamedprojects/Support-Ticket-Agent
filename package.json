@@ -1,0 +1,10 @@
+{
+  "name": "support-ticket-agent",
+  "private": true,
+  "description": "Pins the Supabase command-line tool",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@supabase/supabase-js": "2.120.1",
+    "supabase": "3.6.0"
+  }
+}

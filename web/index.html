@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Only our own scripts, and only connections to Supabase -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src http://127.0.0.1:54321 ws://127.0.0.1:54321; form-action 'self'; base-uri 'none'">
+  <title>Log in · ZZZ Store support</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/supabase.js" defer></script>
+  <script src="js/login.js" type="module"></script>
+</head>
+<body class="login">
+<main>
+  <p class="brand">ZZZ Store <span>Support</span></p>
+  <h1>Log in</h1>
+  <form>
+    <label for="email">Email</label>
+    <input id="email" type="email" autocomplete="username" required>
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <button class="primary">Log in</button>
+    <p id="message" class="message" role="status"></p>
+  </form>
+</main>
+</body>
+</html>

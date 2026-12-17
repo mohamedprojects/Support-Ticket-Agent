@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Only our own scripts, and only connections to Supabase -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src http://127.0.0.1:54321 ws://127.0.0.1:54321; form-action 'self'; base-uri 'none'">
+  <title>My tickets · ZZZ Store support</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/supabase.js" defer></script>
+  <script src="js/customer.js" type="module"></script>
+</head>
+<body class="customer" hidden>
+<header class="bar">
+  <p class="brand">ZZZ Store <span>Support</span></p>
+  <button type="button" id="logout" class="quiet">Log out</button>
+</header>
+<p id="offline" class="offline" role="status" hidden>Live updates are off. Trying to reconnect…</p>
+<main>
+  <section>
+    <h1>How can we help?</h1>
+    <form>
+      <label for="subject">Subject</label>
+      <input id="subject" minlength="3" maxlength="150" required>
+      <label for="body">Message</label>
+      <textarea id="body" rows="6" minlength="10" maxlength="4000" required></textarea>
+      <p class="small">AI helps us prepare replies. A person checks every one before you get it.</p>
+      <button class="primary">Send ticket</button>
+      <p id="form-message" class="message" role="status"></p>
+    </form>
+  </section>
+  <section aria-labelledby="mine">
+    <h2 id="mine">My tickets</h2>
+    <p id="list-message" class="message" role="status"></p>
+    <div id="tickets" aria-live="polite"></div>
+  </section>
+</main>
+</body>
+</html>

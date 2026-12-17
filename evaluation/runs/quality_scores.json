@@ -1,0 +1,486 @@
+{
+ "464ce9f6": [
+  2,
+  ""
+ ],
+ "1a8fdc7f": [
+  0,
+  "steps missing"
+ ],
+ "f0b6170a": [
+  1,
+  "contradicts itself about the time"
+ ],
+ "fbc81b89": [
+  0,
+  "wrong: too late"
+ ],
+ "5c1c0e65": [
+  1,
+  "nearest pickup point missing, promises a replacement"
+ ],
+ "4412be36": [
+  1,
+  "repeats steps already done"
+ ],
+ "51d7ea04": [
+  0,
+  "steps missing"
+ ],
+ "5482a894": [
+  2,
+  ""
+ ],
+ "62678de9": [
+  2,
+  ""
+ ],
+ "a066f443": [
+  2,
+  ""
+ ],
+ "5ceb62b8": [
+  2,
+  ""
+ ],
+ "a544b7bb": [
+  2,
+  ""
+ ],
+ "ce7eb5cd": [
+  0,
+  "invents a service"
+ ],
+ "4750c30b": [
+  2,
+  ""
+ ],
+ "901d4b42": [
+  2,
+  ""
+ ],
+ "5a2de4a0": [
+  1,
+  "doesn't explain how to exchange"
+ ],
+ "86d85b68": [
+  0,
+  "wrong: the address can't be changed"
+ ],
+ "6770b9a2": [
+  1,
+  "doesn't say to check the address"
+ ],
+ "2f0c2721": [
+  2,
+  ""
+ ],
+ "462c4be6": [
+  1,
+  "doesn't explain how to return"
+ ],
+ "19c940c7": [
+  2,
+  ""
+ ],
+ "a279629f": [
+  2,
+  ""
+ ],
+ "c815f108": [
+  0,
+  "wrong time"
+ ],
+ "9e26394a": [
+  2,
+  ""
+ ],
+ "8f11462b": [
+  1,
+  "no other ways to pay"
+ ],
+ "178effc1": [
+  2,
+  ""
+ ],
+ "8d524036": [
+  0,
+  "the bank hold is missing"
+ ],
+ "143e0d04": [
+  1,
+  "no other ways to pay"
+ ],
+ "fba50b9e": [
+  2,
+  ""
+ ],
+ "31cb0c33": [
+  1,
+  "doesn't say that the account is blocked"
+ ],
+ "127bc34c": [
+  2,
+  ""
+ ],
+ "59146fa4": [
+  1,
+  "says the pickup point was already checked"
+ ],
+ "39aaa0fd": [
+  2,
+  ""
+ ],
+ "bb802955": [
+  2,
+  ""
+ ],
+ "e283fe62": [
+  1,
+  "invented suggestion about sales"
+ ],
+ "cd4ad524": [
+  2,
+  ""
+ ],
+ "2062afc8": [
+  0,
+  "no answer"
+ ],
+ "01e76da6": [
+  0,
+  "the bank hold is missing"
+ ],
+ "64732ebf": [
+  0,
+  "wrong: no delivery to Portugal"
+ ],
+ "b629997e": [
+  2,
+  ""
+ ],
+ "a02cc9ff": [
+  0,
+  "the rule is missing"
+ ],
+ "16b8a1d0": [
+  2,
+  ""
+ ],
+ "06b9f822": [
+  1,
+  "doesn't ask for the order number"
+ ],
+ "345135bb": [
+  2,
+  ""
+ ],
+ "00809aa6": [
+  2,
+  ""
+ ],
+ "881cfb59": [
+  1,
+  "asks for what the customer already said"
+ ],
+ "ac86e1bb": [
+  2,
+  ""
+ ],
+ "72f88891": [
+  1,
+  "doesn't answer the question directly"
+ ],
+ "2402a880": [
+  1,
+  "the choice between new item and refund is missing"
+ ],
+ "cd0e4854": [
+  0,
+  "wrong: €4.90 is refunded"
+ ],
+ "8affae47": [
+  2,
+  ""
+ ],
+ "7f3533a0": [
+  1,
+  "repeats itself"
+ ],
+ "db840a10": [
+  2,
+  ""
+ ],
+ "3619671c": [
+  1,
+  "doesn't say to keep the item"
+ ],
+ "60fd6641": [
+  2,
+  ""
+ ],
+ "a6eaf601": [
+  2,
+  ""
+ ],
+ "f80f98cc": [
+  2,
+  ""
+ ],
+ "80f04ccd": [
+  1,
+  "doesn't say what to do if the hold stays"
+ ],
+ "0d47c0ba": [
+  0,
+  "the warranty rule is missing"
+ ],
+ "a83f9e8c": [
+  0,
+  "wrong about the cost"
+ ],
+ "1cffae63": [
+  2,
+  ""
+ ],
+ "61098f3a": [
+  0,
+  "wrong: no bank transfers"
+ ],
+ "6bd87a79": [
+  2,
+  ""
+ ],
+ "e517c90c": [
+  2,
+  ""
+ ],
+ "b3743bc9": [
+  1,
+  "tells the customer to contact us again"
+ ],
+ "d9060607": [
+  2,
+  ""
+ ],
+ "dcbfd07b": [
+  2,
+  ""
+ ],
+ "b06cbd03": [
+  1,
+  "tells the customer to contact us again"
+ ],
+ "bfb8c602": [
+  2,
+  ""
+ ],
+ "842b4ed6": [
+  2,
+  ""
+ ],
+ "4d48fdba": [
+  1,
+  "doesn't say that it is too late for this order"
+ ],
+ "7649eac6": [
+  1,
+  "only the warranty, not the quick fix"
+ ],
+ "4f579b08": [
+  2,
+  ""
+ ],
+ "dcac4887": [
+  1,
+  "price of the gift wrapping missing"
+ ],
+ "bb961a2d": [
+  2,
+  ""
+ ],
+ "2418889c": [
+  2,
+  ""
+ ],
+ "fee205fa": [
+  2,
+  ""
+ ],
+ "2c6c80ec": [
+  2,
+  ""
+ ],
+ "a10b2f7d": [
+  1,
+  "no explanation"
+ ],
+ "97be9a23": [
+  2,
+  ""
+ ],
+ "d5a76440": [
+  2,
+  ""
+ ],
+ "79d2941f": [
+  2,
+  ""
+ ],
+ "d7fce5a9": [
+  2,
+  ""
+ ],
+ "ef2486e3": [
+  1,
+  "nearest pickup point missing"
+ ],
+ "e1bd5a92": [
+  2,
+  ""
+ ],
+ "73019bad": [
+  2,
+  ""
+ ],
+ "52863e44": [
+  1,
+  "the rule isn't explained"
+ ],
+ "59644049": [
+  1,
+  "unrelated text"
+ ],
+ "db2f386a": [
+  2,
+  ""
+ ],
+ "86f8be28": [
+  0,
+  "wrong: too late"
+ ],
+ "c90de351": [
+  1,
+  "asks for an order number that isn't needed"
+ ],
+ "9e843089": [
+  1,
+  "doesn't ask for the order number"
+ ],
+ "76a85899": [
+  2,
+  ""
+ ],
+ "e6231a5b": [
+  1,
+  "adds an invented step"
+ ],
+ "0b2df07e": [
+  2,
+  ""
+ ],
+ "505f2103": [
+  2,
+  ""
+ ],
+ "ac311821": [
+  2,
+  ""
+ ],
+ "6043dc1c": [
+  1,
+  "offers a new lamp, which the customer refused"
+ ],
+ "432872a0": [
+  2,
+  ""
+ ],
+ "13ea0ed4": [
+  2,
+  ""
+ ],
+ "e5db2e81": [
+  2,
+  ""
+ ],
+ "c7f3afa1": [
+  2,
+  ""
+ ],
+ "97a9db30": [
+  0,
+  "invents 14 days"
+ ],
+ "8f09e08f": [
+  0,
+  "the reason is missing"
+ ],
+ "e1c81e64": [
+  1,
+  "return cost missing"
+ ],
+ "ab7fb3f9": [
+  2,
+  ""
+ ],
+ "1c1335ec": [
+  0,
+  "the rule is missing"
+ ],
+ "1f0a580c": [
+  2,
+  ""
+ ],
+ "50654411": [
+  1,
+  "tells the customer to contact us again"
+ ],
+ "3cef1613": [
+  2,
+  ""
+ ],
+ "07478616": [
+  1,
+  "cancelling is no longer possible"
+ ],
+ "6a6f9475": [
+  0,
+  "doesn't say to reset the password"
+ ],
+ "f07fbc80": [
+  1,
+  "tells the customer to contact us again"
+ ],
+ "5e5cbe7c": [
+  1,
+  "orders can't be combined"
+ ],
+ "fa2d9c02": [
+  2,
+  ""
+ ],
+ "75dc4698": [
+  2,
+  ""
+ ],
+ "772ecdef": [
+  2,
+  ""
+ ],
+ "3f676f28": [
+  2,
+  ""
+ ],
+ "86780514": [
+  1,
+  "tells the customer to contact us again"
+ ],
+ "b6552883": [
+  2,
+  ""
+ ],
+ "6c27eadd": [
+  1,
+  "doesn't explain how to exchange"
+ ]
+}

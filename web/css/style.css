@@ -1,0 +1,119 @@
+/* Amber is used for one thing only: gaps that a person must fill. */
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#f3f4f7, #14161c);
+  --panel: light-dark(#ffffff, #1d2029);
+  --ink: light-dark(#1b1f2a, #e8eaf0);
+  --muted: light-dark(#5b6274, #a2a9ba);
+  --line: light-dark(#d9dce4, #343949);
+  --accent: light-dark(#2f47b5, #93a5ff);
+  --on-accent: light-dark(#ffffff, #10142a);
+  --soft: light-dark(#e9ecfa, #262c47);
+  --gap: light-dark(#fff0c9, #43350f);
+  --gap-ink: light-dark(#6a4a00, #ffd978);
+  --bad: light-dark(#b3261e, #ff9a90);
+  --radius: 8px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+h1, h2, h3, p, ul, ol { margin: 0; }
+h1 { font-size: 1.5rem; line-height: 1.25; text-wrap: balance; }
+h2 { font-size: 1.1rem; }
+h3 { font-size: 1rem; }
+h1:focus { outline: none; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 68ch; }
+.small { color: var(--muted); font-size: .875rem; }
+.hidden-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Forms */
+label { font-weight: 600; font-size: .925rem; }
+input:not([type=radio], [type=checkbox]), textarea {
+  display: block; width: 100%; margin: 4px 0 16px; padding: 10px 12px; font: inherit; color: inherit;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+}
+textarea { resize: vertical; }
+button { font: inherit; color: inherit; cursor: pointer; border-radius: var(--radius); }
+.primary { padding: 10px 18px; font-weight: 600; color: var(--on-accent); background: var(--accent); border: 1px solid var(--accent); }
+.quiet { padding: 10px 14px; background: none; border: 1px solid var(--line); }
+.quiet:hover { background: var(--soft); }
+button:disabled { opacity: .5; cursor: not-allowed; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.message { min-height: 1.5em; margin-top: 8px; color: var(--muted); }
+.message.error { color: var(--bad); }
+
+/* Top bar */
+.bar { display: flex; align-items: center; justify-content: space-between; padding: 10px 20px; background: var(--panel); border-bottom: 1px solid var(--line); }
+.bar .quiet { padding: 6px 12px; }
+.brand { font-weight: 700; }
+.brand span { font-weight: 400; color: var(--muted); }
+.offline { padding: 8px 20px; background: var(--soft); font-size: .925rem; }
+
+/* Login */
+.login { display: grid; place-items: center; min-height: 100vh; padding: 16px; }
+.login main { width: 100%; max-width: 360px; padding: 28px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.login h1 { margin: 20px 0 16px; }
+.login .primary { width: 100%; }
+
+/* Customer */
+.customer main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+.customer h1 { margin-bottom: 16px; }
+.customer form .primary { margin-top: 12px; }
+.customer section + section { margin-top: 32px; }
+.card { margin-top: 12px; padding: 16px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+.card header { display: flex; gap: 12px; justify-content: space-between; align-items: start; }
+.card h3 { overflow-wrap: anywhere; }
+.card > .text { margin-top: 8px; }
+.tag { flex: none; padding: 1px 10px; font-size: .825rem; border: 1px solid var(--line); border-radius: 99px; color: var(--muted); }
+.tag.done { color: var(--accent); background: var(--soft); border-color: transparent; }
+.reply { margin-top: 16px; padding: 14px 16px; background: var(--soft); border-radius: var(--radius); }
+
+/* Staff */
+.staff { display: flex; flex-direction: column; height: 100vh; }
+.staff main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minmax(0, 1fr); }
+.staff nav { overflow-y: auto; background: var(--panel); border-right: 1px solid var(--line); }
+.filter { display: flex; gap: 16px; margin: 0; padding: 14px 16px 6px; border: 0; }
+.filter label { font-weight: 400; }
+.staff nav .message { margin: 0; padding: 0 16px; min-height: 0; }
+.staff nav ul { padding: 4px 8px 16px; list-style: none; }
+.row { display: block; width: 100%; padding: 10px; text-align: left; background: none; border: 0; }
+.row:hover, .row[aria-current] { background: var(--soft); }
+.row-top { display: flex; gap: 8px; justify-content: space-between; }
+.row strong { font-weight: 600; overflow-wrap: anywhere; }
+.row .small { display: block; }
+.urgency { flex: none; font-size: .825rem; color: var(--muted); }
+.urgency.high { color: var(--bad); font-weight: 700; }
+.nothing { place-self: center; color: var(--muted); }
+#ticket { display: grid; grid-template-columns: minmax(0, 1fr) 340px; min-height: 0; }
+.work, aside { overflow-y: auto; padding: 24px; }
+aside { border-left: 1px solid var(--line); }
+#back { display: none; margin-bottom: 16px; }
+.work > * { max-width: 72ch; }
+.question { margin: 16px 0 20px; padding-left: 14px; border-left: 3px solid var(--line); }
+.notice { margin-bottom: 20px; padding: 12px 14px; background: var(--soft); border-radius: var(--radius); }
+#reply { margin-bottom: 12px; }
+.gaps { margin-bottom: 14px; padding: 12px 14px; color: var(--gap-ink); background: var(--gap); border-radius: var(--radius); }
+.gaps p { font-weight: 600; }
+.gaps ul { padding: 0; list-style: none; }
+.gap { margin-top: 6px; padding: 4px 0; text-align: left; text-decoration: underline; background: none; border: 0; }
+.check { display: block; font-weight: 400; }
+.buttons { display: flex; gap: 10px; margin-top: 16px; }
+.source { margin-top: 10px; padding: 10px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); font-size: .925rem; }
+.source summary { cursor: pointer; }
+.source .text { margin-top: 8px; }
+.source ol { margin-top: 8px; padding-left: 20px; overflow-wrap: anywhere; }
+
+/* Medium screens: sources below the reply */
+@media (max-width: 1100px) {
+  #ticket { display: block; overflow-y: auto; }
+  .work, aside { overflow: visible; }
+  aside { border-left: 0; border-top: 1px solid var(--line); }
+}
+/* Phones: the list or the ticket */
+@media (max-width: 720px) {
+  .staff main { display: block; overflow-y: auto; }
+  .staff nav { border-right: 0; min-height: 100%; }
+  .nothing, .staff:not(.detail-open) #ticket, .detail-open nav { display: none; }
+  .work, aside { padding: 16px; }
+  #back { display: inline-block; }
+}

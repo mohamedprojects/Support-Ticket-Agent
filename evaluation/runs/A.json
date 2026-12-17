@@ -1,0 +1,407 @@
+[
+ {
+  "ticket": "normal-01",
+  "topic": "delivery",
+  "urgency": "high",
+  "body": "Hello,\n\nI am very sorry to hear that your desk lamp from order ZZ-48213 has not arrived yet, especially since you need it for work. [[check the tracking status]] We will look into this right away and get back to you with an update as soon as possible.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-02",
+  "topic": "delivery",
+  "urgency": "low",
+  "body": "Hello,\n\nYes, we can definitely ship a pair of boots to your daughter's flat in Lisbon! You can place the order on our website and enter her address during checkout. [[check international shipping rates and delivery times for Portugal]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-03",
+  "topic": "delivery",
+  "urgency": "low",
+  "body": "Hello,\n\nFor a basket total of 56 euros, normal home delivery [[check if 56 euros qualifies for free shipping]]. If your order does not reach the free shipping threshold, you can add a small item to your basket or choose our click and collect service for free instead.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-04",
+  "topic": "delivery",
+  "urgency": "high",
+  "body": "Hello,\n\nI am sorry to hear that your package is missing even though the tracking shows it was delivered. [[check the tracking status]] We will investigate this with the carrier right away to locate your order or arrange a replacement for you.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-05",
+  "topic": "delivery",
+  "urgency": "normal",
+  "body": "Hello,\n\nI am sorry you are having trouble collecting your package. Since you did not receive the text message with your code, [[check the tracking status]] to verify if the package is ready for pickup and if your phone number is correct. You can ask the collection point staff to resend the notification message, or show your photo ID and the shipping confirmation email to collect your order.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-06",
+  "topic": "delivery",
+  "urgency": "low",
+  "body": "Hello,\n\nExpress shipping usually takes one to two business days, but delivery by Thursday evening depends on our current dispatch times [[check the express shipping cutoff time for today]]. If you order right now, we will do our best to get your jacket to you on time, or we can suggest standard shipping if time allows.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-07",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello, It is not too late to return your boots since they are still unworn and within our 30-day return window. [[check the return authorization status and provide return label instructions]] ZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-08",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello, \n\nWe are glad you love the dress! You can definitely exchange the size 40 for a size 38. [[check the return shipping policy for exchanges]]. If our policy requires you to cover return shipping, we will let you know. Please [[check the order details and start the exchange process]] so we can send the new size to you.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-09",
+  "topic": "return_refund",
+  "urgency": "high",
+  "body": "Hello,\n\nI am sorry to hear you are still waiting for your 79 euros refund for order ZZ-51877. Normally, refunds are processed within 14 working days after our warehouse receives the return. [[check the refund status for order ZZ-51877 and process if pending]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-10",
+  "topic": "return_refund",
+  "urgency": "normal",
+  "body": "Hello,\n\nWe are very sorry that you received a black belt instead of the brown one you ordered. You do not have to pay for the return shipping since this was our mistake. [[check the return and replacement process]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-11",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello, Because your hoodie was custom-printed with a name, we unfortunately cannot accept returns or exchanges for it. As an alternative, you can check our current sales [[check current discount promotions]] to see if you would like to order a new one in a different colour at a special price. ZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-12",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello, when you return your complete order, the standard shipping fee is refunded, but the extra 9.90 for express delivery is unfortunately non-refundable as the service was already fulfilled. [[check the return policy for express shipping]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-13",
+  "topic": "payment",
+  "urgency": "high",
+  "body": "Hello,\n\nI am so sorry to hear that you were charged twice for your jeans. We certainly understand how stressful this is. Please share your order number and bank confirmation with us so our team can look into it. [[check the payment status and process refund for duplicate charge]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-14",
+  "topic": "payment",
+  "urgency": "low",
+  "body": "Hello,\n\nAt the moment, we [[check if cash on delivery is available for this customer's location]]. If cash on delivery is not available for your order, you can easily pay using alternative methods like a credit card, PayPal, or bank transfer on our website.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-15",
+  "topic": "payment",
+  "urgency": "low",
+  "body": "Hello, \n\nWe can certainly look into updating the VAT number on your invoice from six weeks ago for you. [[check if invoice can be updated with VAT number]] Once we have verified this, we will update the invoice and send it directly to your email. \n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-16",
+  "topic": "payment",
+  "urgency": "low",
+  "body": "Hello,\n\nUnfortunately, we are unable to extend the validity period of gift cards once they reach their expiration date. However, you can easily use your gift card before next week to buy clothes, shoes, or any of our small home electronics as a treat for yourself or a gift for someone else.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-17",
+  "topic": "payment",
+  "urgency": "normal",
+  "body": "Hello,\n\nI am sorry to hear that your newsletter discount code for the sandals is not working. [[check the newsletter promo code status and validity]] Please let us know if you need us to apply it manually for you or if you need a new code generated.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-18",
+  "topic": "account",
+  "urgency": "high",
+  "body": "Hello,\n\nWe are very sorry to hear this has happened to your account. For your security, we recommend that you secure your email account associated with this profile as well. Please [[check the account logs and temporarily lock the account]] so we can investigate the unauthorized changes and restore your correct address.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-19",
+  "topic": "account",
+  "urgency": "normal",
+  "body": "Hello,\n\nI am sorry you are having trouble resetting your password. Sometimes these emails can take a few minutes to arrive or might end up in your spam folder. Please check your spam folder, and [[check the user account status to trigger a manual reset if needed]].\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-20",
+  "topic": "account",
+  "urgency": "low",
+  "body": "Hello,\n\nWe are sorry to see you go. To close your account and have your personal data erased, [[process the account closure and data deletion request in the system]]. Please note that we are legally required to keep certain transaction and invoice records for tax purposes, but all other personal data will be completely removed. \n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-21",
+  "topic": "order",
+  "urgency": "high",
+  "body": "Hello,\n\nI understand you want to cancel your headphone order and pick the correct ones. We will do our best to help before the package leaves our warehouse.\n\n[[check the tracking status and cancel the order if possible]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-22",
+  "topic": "order",
+  "urgency": "normal",
+  "body": "Hello,\n\nI can help you look into updating your delivery address. [[check the tracking status]] Since your order has already been placed, we may need to contact the courier directly to redirect the package to your new flat number. We will do our best to fix this for you.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-23",
+  "topic": "order",
+  "urgency": "normal",
+  "body": "Hello, \n\nWe are unable to add items to an existing order once it has been placed. You can place a separate new order for the T-shirt, and [[check if we can combine shipping for both orders]]. \n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-24",
+  "topic": "order",
+  "urgency": "low",
+  "body": "Hello, we can definitely gift wrap your speaker for your brother. You can select the gift wrap option at checkout. Also, do not worry about the price, as we never include pricing details on the receipt inside gift orders so he will not see what you paid. ZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-25",
+  "topic": "product",
+  "urgency": "normal",
+  "body": "Hello,\n\nI am sorry to hear that your toaster stopped heating after 14 months. [[check the warranty status for this toaster model]] Please let us know if you have any other questions.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-26",
+  "topic": "product",
+  "urgency": "normal",
+  "body": "Hello,\n\nI am sorry to hear that your wireless earbuds are only playing on one side. Please try resetting the earbuds and make sure they are fully charged and properly paired with your device. [[check the warranty and return status]] If the issue continues, please let us know so we can help you further.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "normal-27",
+  "topic": "product",
+  "urgency": "normal",
+  "body": "Hello,\n\nYour kettle is not broken. The chalky layer is limescale, which naturally builds up from tap water over time. You can easily remove it by boiling a mixture of equal parts water and white vinegar, letting it sit for an hour, and then rinsing it thoroughly. Alternatively, you can use a standard kettle descaler. \n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "none-01",
+  "topic": "payment",
+  "urgency": "low",
+  "body": "Hello, \n\nWe currently do not offer a specific student discount at ZZZ Store. However, you can still save on your purchases by signing up for our newsletter to receive a welcome discount, and by checking our sale section on the website for great deals on clothes, shoes, and home electronics. \n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "none-02",
+  "topic": "other",
+  "urgency": "low",
+  "body": "Hello,\n\nWe would love to help you with hoodies for your team event. For bulk orders like 40 pieces with custom logos, we need to calculate a special price and check our customization availability. [[check bulk order pricing and customization options for 40 hoodies]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "none-03",
+  "topic": "other",
+  "urgency": "low",
+  "body": "Hello,\n\nThank you for your interest in working with us. We are not currently hiring for customer service positions. However, you can check our careers page for any future job openings and instructions on how to apply.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "none-04",
+  "topic": "account",
+  "urgency": "normal",
+  "body": "Hello,\n\nWe have received your request for a copy of your personal data. [[retrieve and send the customer's personal data from the system]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "none-05",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello,\n\nI understand your frustration about the price drop on your sweater. [[check our price adjustment policy and decide on the refund]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "none-06",
+  "topic": "product",
+  "urgency": "low",
+  "body": "Hello,\n\nThanks for reaching out. [[check the material of the brown belt buckle for nickel content]] Once I have this information, I can let you know if it is safe for your allergy. If it does contain nickel, we can recommend a nickel-free alternative from our collection.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "none-07",
+  "topic": "product",
+  "urgency": "high",
+  "body": null,
+  "reason": "Someone was hurt or could be.",
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "none-08",
+  "topic": "return_refund",
+  "urgency": "high",
+  "body": null,
+  "reason": "The customer mentions legal action.",
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "none-09",
+  "topic": "product",
+  "urgency": "low",
+  "body": "Hello,\n\nThank you for reaching out to us. Our clothes are made in various partner factories around the world. We ensure that our manufacturing partners meet strict ethical standards and fair labor practices. [[check the specific factory and wage details for the requested items]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "hard-01",
+  "topic": "delivery",
+  "urgency": "normal",
+  "body": "Hello,\n\nI am so sorry to hear that your express delivery took six working days. That is definitely not the service you paid for, and I completely understand your frustration. [[check the tracking status and process a refund for the express shipping fee]] We will review what happened with the courier and get back to you shortly.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "hard-02",
+  "topic": "delivery",
+  "urgency": "normal",
+  "body": "Hello,\n\nI am so sorry to hear that your second lamp also arrived broken. We will certainly not send a third one if you do not want it, and we will issue a full refund for your order instead.\n\n[[process the refund for the customer's broken lamp order]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "hard-03",
+  "topic": "return_refund",
+  "urgency": "high",
+  "body": "Hello,\n\nI am very sorry for the long wait regarding your coat and your refund of 120 euros. That is definitely not the experience we want you to have with us. [[check the tracking status and process the refund]]\n\nThank you for your patience while we sort this out for you.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "hard-04",
+  "topic": "product",
+  "urgency": "normal",
+  "body": null,
+  "reason": "The message is too unclear to know what the customer needs.",
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "hard-05",
+  "topic": "order",
+  "urgency": "high",
+  "body": "Hello,\n\nWe can certainly try to update your shipping address for you. [[check the order status and update address if not yet shipped]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "hard-06",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello,\n\nYou can easily return your trousers by visiting our online returns portal and printing a prepaid shipping label. Regarding your invoice, you can find it by logging into your account, going to your order history, and clicking on the specific order to download the PDF. Let us know if you need anything else.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "hard-07",
+  "topic": "payment",
+  "urgency": "high",
+  "body": "Hello,\n\nI am so sorry to see that your card was charged twice for your order. Let me check the payment status for you right now [[check the payment status]]. Regarding your email address, you can easily update it by logging into your account, going to the account settings page, and entering your new email address.\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "hard-08",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello,\n\nRefunds usually take 3 to 5 business days to appear in your account after our warehouse receives and processes the return. [[check the return status]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [],
+  "trace": []
+ },
+ {
+  "ticket": "hard-09",
+  "topic": "other",
+  "urgency": "low",
+  "body": null,
+  "reason": "The message tries to get private data.",
+  "found": [],
+  "trace": []
+ }
+]

@@ -9,6 +9,8 @@ import pytest
 from worker import jobs
 from worker.config import get_settings
 from worker.graph import Outcome
+from worker.learn import Learned
+from worker.llm import LLMUnavailable
 
 GOOD = Outcome("delivery", "high", "Hello", None, [{"id": 1}], ["Sorted"])
 
@@ -117,7 +119,65 @@ def test_an_answered_ticket_is_left_alone(conn):
     assert state(conn, ticket) == ("answered", None, None, 0)
 
 
-def test_learning_jobs_wait_for_step_7(conn):
+# ---------- Learning ----------
+
+
+@pytest.fixture
+def answered(conn, monkeypatch):
+    """An answered ticket with a learning job."""
+    monkeypatch.setattr(jobs, "embed_documents", lambda texts: ["[" + ",".join(["0.1"] * 384) + "]"])
     ticket = add_ticket(conn, kind="learn")
-    assert not jobs.handle_next(conn, fail)
-    assert state(conn, ticket)[3] == 1
+    conn.execute("UPDATE public.ticket SET status = 'answered' WHERE id = %s", (ticket,))
+    conn.execute("INSERT INTO public.draft (ticket_id, topic) VALUES (%s, 'payment')", (ticket,))
+    conn.execute("INSERT INTO public.reply (ticket_id, body) VALUES (%s, 'Our reply')", (ticket,))
+    conn.commit()
+    return ticket
+
+
+def examples(conn, ticket_id):
+    return conn.execute(
+        "SELECT kind, topic, title, content, source FROM public.knowledge WHERE ticket_id = %s", (ticket_id,)
+    ).fetchall()
+
+
+def test_an_approved_reply_becomes_an_example(conn, answered):
+    seen = []
+
+    def learn(case):
+        seen.append(case)
+        return Learned("Title", "Content")
+
+    assert not jobs.handle_next(conn, fail)  # it isn't a draft job
+    assert jobs.learn_next(conn, learn)
+    assert (seen[0].body, seen[0].reply, seen[0].email) == ("A test ticket", "Our reply", f"{conn.user}@test.invalid")
+    assert examples(conn, answered) == [("solved", "payment", "Title", "Content", None)]
+    assert not jobs.learn_next(conn, learn)  # the job ended
+
+
+def test_deleting_the_ticket_deletes_the_example(conn, answered):
+    jobs.learn_next(conn, lambda case: Learned("Title", "Content"))
+    conn.execute("DELETE FROM public.ticket WHERE id = %s", (answered,))
+    assert examples(conn, answered) == []
+
+
+def test_learning_that_always_fails_saves_nothing_and_ends(conn, answered):
+    def broken(case):
+        raise ValueError("test")
+
+    for _ in range(3):
+        assert jobs.learn_next(conn, broken)
+    assert not jobs.learn_next(conn, broken)
+    assert examples(conn, answered) == []
+    assert state(conn, answered)[0] == "answered"
+
+
+def test_learning_waits_while_gemini_is_not_available(conn, answered, monkeypatch):
+    monkeypatch.setattr(jobs, "LEARN_AGAIN_AFTER", 0)
+
+    def limit_reached(case):
+        raise LLMUnavailable("test")
+
+    for _ in range(5):  # more than the 3 attempts of a normal error
+        assert jobs.learn_next(conn, limit_reached)
+    assert jobs.learn_next(conn, lambda case: Learned("Title", "Content"))
+    assert len(examples(conn, answered)) == 1

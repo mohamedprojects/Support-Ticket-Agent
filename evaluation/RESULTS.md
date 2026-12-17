@@ -81,6 +81,28 @@ sentence, "Yes, you can still return them, because...", and Gemini copied it int
 still return them, because newsletter codes don't work on sale items." Only reading the drafts showed it. The example
 was replaced with a rule. The bad runs are kept in `runs/` with `bug` in their names.
 
+## The backup: Groq with `gpt-oss-120b`
+
+Groq answers real tickets when Gemini's free limit is reached. It isn't used for any other score on this page.
+Tested on 15 of the 45 dev tickets (every third one), with the same prompts and search:
+
+| Same 15 tickets | Gemini | Groq |
+|---|---|---|
+| Topic | 15 of 15 | 15 of 15 |
+| Missed and needless handoffs | 0 | 0 |
+| Drafts to send as is | 6 of 11 | 6 of 11 |
+| Drafts with small edits | 5 of 11 | 5 of 11 |
+
+The counts are equal, but Groq's mistakes are more serious. It added a rule that doesn't exist about when a replacement
+is shipped, and offered a refund before the investigation ends. It also showed "(S2)", an internal label, to the
+customer: a new automatic check now refuses that. The scorer knew which AI wrote these drafts, and 11 drafts are few.
+
+## Learning from approved replies
+
+Tried once with the real worker, with Groq answering. "Is there a lower price for students?" needed a person. After an
+employee answered a similar ticket and ticked **Use as an example**, the same question got a correct draft. The
+customer's name, a relative's name, the order number, the phone number and a private fact were not in the example.
+
 ## Known weak points
 
 - "Contact us" still appears in some replies, although the customer already did.

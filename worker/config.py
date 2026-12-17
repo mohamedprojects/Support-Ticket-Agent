@@ -21,6 +21,11 @@ class Settings(BaseSettings):
     gemini_model: str = "gemini-3.5-flash-lite"
     gemini_calls_per_minute: int = 8  # keep it below your limit in Google AI Studio
 
+    # --- optional: Groq answers when Gemini can't ---
+    groq_api_key: str = ""
+    groq_model: str = "openai/gpt-oss-120b"
+    groq_calls_per_minute: int = 8
+
     model_config = SettingsConfigDict(env_file=BASE_DIR / ".env", extra="ignore")
 
 

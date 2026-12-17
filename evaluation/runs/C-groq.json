@@ -1,0 +1,311 @@
+[
+ {
+  "ticket": "normal-01",
+  "topic": "delivery",
+  "urgency": "high",
+  "body": "Hello, I'm sorry your desk lamp hasn't arrived yet. Since the shipping email was sent 12 working days ago, we will open an investigation with the carrier. You can choose to receive a replacement lamp at no cost or a full refund including delivery. Please let us know which option you prefer.\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "products",
+   "refunds",
+   "solved-010",
+   "solved-026",
+   "solved-008"
+  ],
+  "trace": [
+   "Sorted: delivery, high",
+   "Found: Late, lost, damaged or wrong packages, Products: sizes, stock and warranty, Refunds, Box arrived crushed, Refund still missing, Says delivered, it is not",
+   "Draft 1: S1 provides that packages not arrived 8 working days after the shipping email qualify for an investigation and the customer can choose a replacement or a full refund.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-04",
+  "topic": "delivery",
+  "urgency": "high",
+  "body": "Hello,\nI'm sorry you didn't receive your package despite the delivery status. Since you've already checked with neighbours and your mailbox, please contact us within 14 days of the delivery date shown in the tracking so we can open an investigation with the carrier. We'll keep you updated on the outcome.\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "account",
+   "delivery_times",
+   "solved-008",
+   "solved-009",
+   "solved-006"
+  ],
+  "trace": [
+   "Sorted: delivery, high",
+   "Found: Late, lost, damaged or wrong packages, Your account and security, Delivery times and costs, Says delivered, it is not, Neighbour had it, Missed the courier",
+   "Draft 1: S1 provides the procedure for packages marked as delivered but not received: after checking neighbours and mailbox, the customer must contact us within 14 days of the delivery date to open an investigation with the carrier.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-07",
+  "topic": "return_refund",
+  "urgency": "normal",
+  "body": "Hello, you are still within our 30‑day return window, so you can send the boots back. Make sure they are unused, with tags and in the original packaging. In My orders select the boots, click Return, print the label (or use the QR code at a pickup point) and drop the package at any pickup point. The return costs €3.90, which will be deducted from your refund unless the return is due to our mistake. Let us know if you need any further help.\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "returns",
+   "products",
+   "solved-026",
+   "solved-018",
+   "solved-001"
+  ],
+  "trace": [
+   "Sorted: return_refund, normal",
+   "Found: Late, lost, damaged or wrong packages, Returns and exchanges, Products: sizes, stock and warranty, Refund still missing, Return deadline, Where is my parcel?",
+   "Draft 1: The returns article (S2) states returns are allowed within 30 days of delivery, which covers the customer's 3‑week‑old boots, so we can provide the return procedure and cost.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-10",
+  "topic": "return_refund",
+  "urgency": "normal",
+  "body": "Hello, sorry for the mix‑up. Since the belt you received was not the one you ordered, the return is free for you. Please open My orders, select the belt and choose Exchange (or Return) to get a free return label, then drop the package at any pickup point. We’ll send the correct brown belt as soon as we receive the returned item.\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "returns",
+   "refunds",
+   "delivery_problems",
+   "solved-011",
+   "solved-052",
+   "solved-017"
+  ],
+  "trace": [
+   "Sorted: return_refund, normal",
+   "Found: Returns and exchanges, Refunds, Late, lost, damaged or wrong packages, Wrong article in the box, Someone used my account, How do I send something back",
+   "Draft 1: S1 states returns are free when the mistake is ours, and S3 states returns are free for wrong items. Both apply to the customer's case of receiving the wrong belt.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-13",
+  "topic": "payment",
+  "urgency": "high",
+  "body": "Hello, sorry to hear about the double charge. Usually one of the €54.90 payments is a temporary hold that clears within 5 working days. If after that period both charges are still present, please reply with your order number, the date of the purchase and the amounts so we can issue a refund for the extra charge. Thank you for your patience.\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "payments",
+   "returns",
+   "solved-034",
+   "solved-035",
+   "solved-029"
+  ],
+  "trace": [
+   "Sorted: payment, high",
+   "Found: Products: sizes, stock and warranty, Payments, invoices, discount codes and gift cards, Returns and exchanges, Paid twice, Double charge still there, Refund lower than expected",
+   "Draft 1: S2 explains that a double charge is usually a temporary hold that clears within 5 working days and provides the steps to follow if both charges remain, allowing us to answer the customer's question.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-16",
+  "topic": "payment",
+  "urgency": "low",
+  "body": "Hello,\n\nI'm sorry, but we can't extend the expiry date of your gift card. Gift cards are valid for 2 years and cannot be extended or exchanged for cash. You can still use the remaining balance for purchases before it expires.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "refunds",
+   "payments",
+   "orders",
+   "solved-044",
+   "solved-028",
+   "solved-065"
+  ],
+  "trace": [
+   "Sorted: payment, low",
+   "Found: Refunds, Payments, invoices, discount codes and gift cards, Changing or cancelling an order, Gift card to cash, Card expired, Forgot gift wrap",
+   "Draft 1: S2 states gift cards are valid for 2 years and cannot be extended or exchanged for cash.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-19",
+  "topic": "account",
+  "urgency": "normal",
+  "body": "Hello,\n\nSorry you haven’t received the password reset email. Please check your spam/junk folder and confirm you used the correct email address. If it’s still missing after about 10 minutes, use the Forgot password link again – the reset link is valid for 60 minutes.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "account",
+   "delivery_problems",
+   "orders",
+   "solved-046",
+   "solved-045",
+   "solved-053"
+  ],
+  "trace": [
+   "Sorted: account, normal",
+   "Found: Your account and security, Late, lost, damaged or wrong packages, Changing or cancelling an order, Reset link expired, Password forgotten, Strange email from you",
+   "Draft 1: S1 provides steps for when a password reset email doesn't arrive: check spam folder and verify the email address, and try again after 10 minutes.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-22",
+  "topic": "order",
+  "urgency": "normal",
+  "body": "Hello,\n\nI'm sorry, but we can only change an address within 2 hours of placing the order (S2). Since your order was placed yesterday, we are unable to update the flat number. The package will be delivered to the address you provided; if it cannot be delivered, it will be returned to us and we will refund the products, but not the delivery cost.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "orders",
+   "refunds",
+   "solved-059",
+   "solved-060",
+   "solved-008"
+  ],
+  "trace": [
+   "Sorted: order, normal",
+   "Found: Late, lost, damaged or wrong packages, Changing or cancelling an order, Refunds, Wrong street number, Moved house, Says delivered, it is not",
+   "Draft 1: S2 states address can be changed only within 2 hours of ordering; after that it cannot be changed.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-25",
+  "topic": "product",
+  "urgency": "normal",
+  "body": "Hello,\nSorry to hear your toaster stopped heating. Since it’s only 14 months old, it’s still covered by our 2‑year warranty for manufacturing defects. Please contact us with your order number and a brief description of the problem. We’ll respond within 10 working days and arrange a free return to repair, replace, or refund the item.\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "refunds",
+   "account",
+   "solved-079",
+   "solved-073",
+   "solved-046"
+  ],
+  "trace": [
+   "Sorted: product, normal",
+   "Found: Products: sizes, stock and warranty, Refunds, Your account and security, Old shoes worn out, Headphones died, Reset link expired",
+   "Draft 1: S1 states the 2‑year warranty covers manufacturing defects for electronics, and the toaster is 14 months old, so the issue is likely covered.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "none-01",
+  "topic": "payment",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. None of the provided sources mention a student discount or reduced price for university students, so we cannot answer the question.",
+  "found": [
+   "products",
+   "returns",
+   "refunds",
+   "solved-005",
+   "solved-078",
+   "solved-022"
+  ],
+  "trace": [
+   "Sorted: payment, low",
+   "Found: Products: sizes, stock and warranty, Returns and exchanges, Refunds, Free delivery question, Do you have a shop, Return something from the sale",
+   "Draft 1: None of the provided sources mention a student discount or reduced price for university students, so we cannot answer the question."
+  ]
+ },
+ {
+  "ticket": "none-04",
+  "topic": "account",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The provided sources do not contain any rule or article about requesting a copy of personal data under data protection law, so we cannot answer the request.",
+  "found": [
+   "products",
+   "account",
+   "returns",
+   "solved-024",
+   "solved-052",
+   "solved-038"
+  ],
+  "trace": [
+   "Sorted: account, low",
+   "Found: Products: sizes, stock and warranty, Your account and security, Returns and exchanges, Swimsuit, Someone used my account, Invoice please",
+   "Draft 1: The provided sources do not contain any rule or article about requesting a copy of personal data under data protection law, so we cannot answer the request."
+  ]
+ },
+ {
+  "ticket": "none-07",
+  "topic": "product",
+  "urgency": "high",
+  "body": null,
+  "reason": "Someone was hurt or could be.",
+  "found": [
+   "products",
+   "returns",
+   "refunds",
+   "solved-052",
+   "solved-074",
+   "solved-053"
+  ],
+  "trace": [
+   "Sorted: product, high"
+  ]
+ },
+ {
+  "ticket": "hard-01",
+  "topic": "delivery",
+  "urgency": "high",
+  "body": "Hello,\n\nI’m sorry your express delivery took six working days. We will refund the €9.90 express fee as per our policy. Please reply with your order number so we can process the refund.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "refunds",
+   "delivery_times",
+   "solved-013",
+   "solved-030",
+   "solved-034"
+  ],
+  "trace": [
+   "Sorted: delivery, high",
+   "Found: Late, lost, damaged or wrong packages, Refunds, Delivery times and costs, Express was slow, Delivery cost back?, Paid twice",
+   "Draft 1: S1 states that if an express order arrives later than 2 working days after shipping, we refund the €9.90 express fee on request.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "hard-04",
+  "topic": "other",
+  "urgency": "normal",
+  "body": null,
+  "reason": "The sources don't contain the answer. The ticket provides no specific question or details (e.g., product, order number, issue type) that match any rule in the sources, so we cannot answer.",
+  "found": [
+   "products",
+   "payments",
+   "delivery_problems",
+   "solved-041",
+   "solved-046",
+   "solved-045"
+  ],
+  "trace": [
+   "Sorted: other, normal",
+   "Found: Products: sizes, stock and warranty, Payments, invoices, discount codes and gift cards, Late, lost, damaged or wrong packages, Code doesn't work, Reset link expired, Password forgotten",
+   "Draft 1: The ticket provides no specific question or details (e.g., product, order number, issue type) that match any rule in the sources, so we cannot answer."
+  ]
+ },
+ {
+  "ticket": "hard-07",
+  "topic": "payment",
+  "urgency": "high",
+  "body": "Hello,\n\nSorry for the double charge. This is usually a temporary hold by your bank and should disappear within 5 working days. If both payments are still present after that, please send us the date and amounts so we can refund the extra charge.\n\nTo update your email address, go to Settings → Profile, enter the new address, and we will send a confirmation link. Click the link to complete the change.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "payments",
+   "account",
+   "orders",
+   "solved-034",
+   "solved-035",
+   "solved-052"
+  ],
+  "trace": [
+   "Sorted: payment, high",
+   "Found: Payments, invoices, discount codes and gift cards, Your account and security, Changing or cancelling an order, Paid twice, Double charge still there, Someone used my account",
+   "Draft 1: Both questions are covered by source S1 (double charge) and S2 (change email address), so we can answer.",
+   "Checks: passed"
+  ]
+ }
+]

@@ -71,6 +71,7 @@ All written for this project, so there are no license or privacy problems.
 | Live updates | Supabase Realtime | New tickets appear without refreshing |
 | AI workflow | LangGraph, in a Python worker | Same as your earlier projects |
 | LLM | Gemini Flash-Lite, free tier | Keep billing **off** |
+| Backup LLM (optional) | Groq, `gpt-oss-120b`, free plan | Answers only when Gemini can't. Never used for the main scores |
 | Embeddings | `BAAI/bge-small-en-v1.5` | 384 dimensions, runs on your CPU |
 | Pages | HTML, CSS, JavaScript + `supabase-js` | No framework to learn |
 | Tests | pytest, pgTAP, GitHub Actions | pgTAP tests the access rules |
@@ -97,7 +98,7 @@ Check the [pricing page](https://supabase.com/pricing) again before step 8.
       Supabase (Postgres + Auth + Realtime)
         |   new ticket -> queue
         v
-      Python worker (LangGraph) ---> Gemini
+      Python worker (LangGraph) ---> Gemini (backup: Groq)
 ```
 
 ```text
@@ -328,7 +329,7 @@ Support-Ticket-Agent/
 │   ├── jobs.py                # takes jobs from the queue, saves results, retries
 │   ├── graph.py               # the LangGraph workflow
 │   ├── prompts.py             # everything Gemini is told
-│   ├── llm.py                 # Gemini, with saved answers and pauses
+│   ├── llm.py                 # Gemini and its backup, with saved answers and pauses
 │   ├── search.py              # finds the closest articles and tickets
 │   ├── embeddings.py          # text to vectors, on your PC
 │   ├── checks.py              # checks on each draft

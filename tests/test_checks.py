@@ -41,6 +41,7 @@ def test_good_replies_pass(reply):
         ("We have opened an investigation.", "can't know or do this yourself: We have opened"),
         ("I've already refunded you.", "can't know or do this yourself"),
         ("Status: [[check the tracking", "gap isn't closed"),
+        ("We can't change it anymore (S2).", "source ids"),
     ],
 )
 def test_bad_replies_are_found(reply, message):

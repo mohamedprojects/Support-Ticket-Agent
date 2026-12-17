@@ -6,6 +6,7 @@ from worker.prompts import Draft
 from worker.search import Found
 
 GAP = re.compile(r"\[\[.+?\]\]", re.DOTALL)
+SOURCE_ID = re.compile(r"\bS\d{1,2}\b")  # "S2" means something only to the AI
 LINK = re.compile(r"https?://\S+|www\.\S+|\S+@\S+\.\w+")
 # "We have opened an investigation" is false: the AI can't do anything. "Once we have checked" is fine.
 DONE = re.compile(
@@ -31,6 +32,8 @@ def find_problems(draft: Draft, found: list[Found], ticket: str) -> list[str]:
     if "[[" in text or "]]" in text:
         problems.append("A gap isn't closed. Write it like [[check the tracking status]].")
 
+    if SOURCE_ID.search(text):
+        problems.append("Don't write source ids such as S1 in the reply. The customer can't see the sources.")
     if wrong := sorted(numbers(text) - numbers(used) - numbers(ticket), key=float):
         problems.append(f"These numbers aren't in the sources you listed: {', '.join(wrong)}.")
     if wrong := [link for link in LINK.findall(text) if link.rstrip(".,)") not in used]:

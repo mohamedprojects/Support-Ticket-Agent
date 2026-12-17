@@ -1,4 +1,4 @@
-"""The AI worker. Waits for new tickets and prepares a draft for each one.
+"""The AI worker. Prepares a draft for each new ticket, and learns from the replies marked as examples.
 
     python -m worker.main
 
@@ -13,8 +13,9 @@ import psycopg
 from worker.config import get_settings
 from worker.embeddings import get_model
 from worker.graph import build_graph, run
-from worker.jobs import handle_next
-from worker.llm import get_llm
+from worker.jobs import handle_next, learn_next
+from worker.learn import make_example
+from worker.llm import get_worker_llm
 from worker.search import search
 
 log = logging.getLogger("worker")
@@ -33,7 +34,10 @@ def work(llm) -> None:
         graph = build_graph(llm, find)
         log.info("Waiting for tickets. Stop with Ctrl+C.")
         while True:
-            if not handle_next(conn, lambda subject, body: run(graph, subject, body)):
+            # Customers who are waiting come first. Learning happens when no ticket is waiting.
+            if handle_next(conn, lambda subject, body: run(graph, subject, body)):
+                continue
+            if not learn_next(conn, lambda case: make_example(llm, case)):
                 time.sleep(WAIT)
 
 
@@ -41,7 +45,7 @@ def main() -> None:
     logging.basicConfig(level=logging.WARNING, format="%(asctime)s  %(message)s", datefmt="%H:%M:%S")
     log.setLevel(logging.INFO)
     log.info("Starting...")
-    llm = get_llm()
+    llm = get_worker_llm()
     get_model()  # load it now, not during the first ticket
     while True:
         try:

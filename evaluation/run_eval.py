@@ -44,14 +44,16 @@ def main() -> None:
     parser.add_argument("version", choices=KINDS)
     parser.add_argument("--name", help="name of the saved run (default: the version)")
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--every", type=int, default=1, help="3 = every third ticket, for a small mix of all types")
     parser.add_argument("--mode", choices=["meaning", "hybrid"], default="meaning")
     parser.add_argument("--articles", type=int, default=LIMITS["article"])
+    parser.add_argument("--llm", choices=["gemini", "groq"], default="gemini")
     parser.add_argument("--hidden", action="store_true")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
 
-    tickets = load("hidden" if args.hidden else "dev")[: args.limit]
-    llm, results = get_llm(), {}
+    tickets = load("hidden" if args.hidden else "dev")[:: args.every][: args.limit]
+    llm, results = get_llm(args.llm), {}
     limits = LIMITS | {"article": args.articles}
     with psycopg.connect(get_settings().database_url, autocommit=True) as conn:
         # Replies learned from real use would change the scores, so they must not be there
@@ -77,9 +79,9 @@ def main() -> None:
             )
             print(f"{number}/{len(tickets)} {t.id}: {outcome.status}", flush=True)
 
-    name = args.name or args.version
+    name = args.name or (args.version if args.llm == "gemini" else f"{args.version}-{args.llm}")
     save(name + ("-hidden" if args.hidden else ""), results)
-    print(f"\n{name}: {len(results)} of {len(tickets)} tickets, {llm.calls} Gemini calls")
+    print(f"\n{name}: {len(results)} of {len(tickets)} tickets, {llm.calls} {llm.name} calls")
     print(*score(tickets, results), sep="\n")
     print("\nMistakes", *mistakes(tickets, results), sep="\n")
 

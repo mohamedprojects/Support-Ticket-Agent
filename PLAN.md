@@ -425,7 +425,7 @@ Clean approved replies and add them to the search.
 **Done when:** a new kind of question first needs a person. After an employee answers it and ticks **Use as example**, a similar ticket gets a good draft. A test proves that personal details are removed.
 
 ### Step 8: Supabase online and final score
-Create the free online project, apply the migrations, load the data and create the demo users. Turn public sign-up **off**. The worker still runs on your PC. Then run the hidden tickets **once**.
+Create the free online project, apply the migrations, load the data and create the demo users. Turn public sign-up **off**. The worker still runs on your PC. Then run the hidden tickets **once**. Done on 2026-12-18: see `evaluation/RESULTS.md`.
 **Done when:** the app works with the online database, tests pass on GitHub, and the final score is recorded, good or bad.
 
 ### Step 9: Publish

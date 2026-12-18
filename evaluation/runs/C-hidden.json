@@ -1,0 +1,311 @@
+[
+ {
+  "ticket": "normal-28",
+  "topic": "delivery",
+  "urgency": "normal",
+  "body": "Hello, \n\nI am sorry you received the wrong item. Since you ordered a hair dryer and received a phone case, you can choose between a new item at no cost or a full refund including delivery. \n\n[[check the order number]]\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "returns",
+   "delivery_problems",
+   "solved-011",
+   "solved-052",
+   "solved-008"
+  ],
+  "trace": [
+   "Sorted: delivery, normal",
+   "Found: Products: sizes, stock and warranty, Returns and exchanges, Late, lost, damaged or wrong packages, Wrong article in the box, Someone used my account, Says delivered, it is not",
+   "Draft 1: Article S3 provides the rules for a wrong item received, requiring us to offer a new item at no cost or a full refund including delivery.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-29",
+  "topic": "delivery",
+  "urgency": "normal",
+  "body": "Hello,\n\nYes, your package will still be there when you are back, because pickup points keep packages for 10 days.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "delivery_times",
+   "refunds",
+   "solved-006",
+   "solved-016",
+   "solved-009"
+  ],
+  "trace": [
+   "Sorted: delivery, normal",
+   "Found: Late, lost, damaged or wrong packages, Delivery times and costs, Refunds, Missed the courier, Package went back, Neighbour had it",
+   "Draft 1: Pickup points keep packages for 10 days, so the package will still be there when the customer returns in 8 days.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-30",
+  "topic": "return_refund",
+  "urgency": "normal",
+  "body": "Hello, \n\nWe can only exchange an item for another size of the same product. To get the kettle instead of the blender, please return the blender within 30 days of delivery by opening My orders, choosing the item and clicking Return. A return costs €3.90, which we take off your refund. Then, you can place a new order for the kettle. \n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "returns",
+   "orders",
+   "products",
+   "solved-010",
+   "solved-021",
+   "solved-076"
+  ],
+  "trace": [
+   "Sorted: return_refund, normal",
+   "Found: Returns and exchanges, Changing or cancelling an order, Products: sizes, stock and warranty, Box arrived crushed, Other colour possible?, White stuff in the kettle",
+   "Draft 1: Article S1 states that exchanges are only for another size of the same product. For another product, the customer must return the item and place a new order.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-31",
+  "topic": "return_refund",
+  "urgency": "normal",
+  "body": "Hello,\n\nIf you paid with a gift card, we put the amount back on the gift card.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "refunds",
+   "returns",
+   "payments",
+   "solved-028",
+   "solved-065",
+   "solved-044"
+  ],
+  "trace": [
+   "Sorted: return_refund, normal",
+   "Found: Refunds, Returns and exchanges, Payments, invoices, discount codes and gift cards, Card expired, Forgot gift wrap, Gift card to cash",
+   "Draft 1: Article S1 explains that if you paid with a gift card, the refund amount is put back on the gift card.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-32",
+  "topic": "payment",
+  "urgency": "low",
+  "body": "Hello,\n\nYou can easily check the remaining balance of your gift card by putting any item in your basket and entering your gift card number on the payment page. It will show the balance before you pay, and you can then simply leave the page without placing an order.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "payments",
+   "refunds",
+   "delivery_problems",
+   "solved-043",
+   "solved-052",
+   "solved-064"
+  ],
+  "trace": [
+   "Sorted: payment, low",
+   "Found: Payments, invoices, discount codes and gift cards, Refunds, Late, lost, damaged or wrong packages, Gift card balance, Someone used my account, It's a gift",
+   "Draft 1: Article S1 and solved ticket S4 explain how to check the remaining balance on a gift card.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-33",
+  "topic": "account",
+  "urgency": "normal",
+  "body": "Hello,\n\nYour account is locked for 30 minutes after 5 wrong passwords, to protect you. It unlocks by itself after 30 minutes, or you can click Forgot password on the login page to reset it and unlock it immediately.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "account",
+   "payments",
+   "products",
+   "solved-047",
+   "solved-052",
+   "solved-045"
+  ],
+  "trace": [
+   "Sorted: account, normal",
+   "Found: Your account and security, Payments, invoices, discount codes and gift cards, Products: sizes, stock and warranty, Locked out, Someone used my account, Password forgotten",
+   "Draft 1: Article S1 explains that after 5 wrong passwords the account is locked for 30 minutes, and resetting the password unlocks it immediately.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-34",
+  "topic": "order",
+  "urgency": "normal",
+  "body": "Hello,\n\nPlease check your spam folder, then look in My orders.\n\n[[check the order status in My orders]]\n\nIf the order is there, everything is fine. If it isn't, the order wasn't placed, and you can order again.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "delivery_problems",
+   "account",
+   "orders",
+   "solved-001",
+   "solved-063",
+   "solved-052"
+  ],
+  "trace": [
+   "Sorted: order, normal",
+   "Found: Late, lost, damaged or wrong packages, Your account and security, Changing or cancelling an order, Where is my parcel?, No email after ordering, Someone used my account",
+   "Draft 1: The customer didn't get a confirmation email an hour after ordering. According to S3 under No confirmation email, they need to check their spam folder, then My orders. If the order isn't there, it wasn't placed, so they can order again. Since the order was placed an hour ago, it is also within the 2-hour cancellation window, but the primary instruction for no confirmation email applies directly.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-35",
+  "topic": "product",
+  "urgency": "normal",
+  "body": "Hello,\n\nI'm sorry, but our 2-year warranty does not cover water damage, so we can't replace or repair your headphones.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "returns",
+   "delivery_problems",
+   "solved-073",
+   "solved-023",
+   "solved-074"
+  ],
+  "trace": [
+   "Sorted: product, normal",
+   "Found: Products: sizes, stock and warranty, Returns and exchanges, Late, lost, damaged or wrong packages, Headphones died, Opened earphones, Dropped my speaker",
+   "Draft 1: Article S1 states that the 2-year warranty does not cover water damage. Therefore, we cannot replace them.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "normal-36",
+  "topic": "product",
+  "urgency": "low",
+  "body": "Hello,\n\nI'm sorry, but we can't reserve products. If the trench coat sells out, click Email me on the product page and we tell you as soon as it is back.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "returns",
+   "orders",
+   "solved-070",
+   "solved-071",
+   "solved-024"
+  ],
+  "trace": [
+   "Sorted: product, low",
+   "Found: Products: sizes, stock and warranty, Returns and exchanges, Changing or cancelling an order, Back in stock?, Reserve an item, Swimsuit",
+   "Draft 1: Article S1 states that we cannot reserve products, which answers the customer's request.",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "none-10",
+  "topic": "other",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not contain any information about collaborations, so the request cannot be answered.",
+  "found": [
+   "products",
+   "account",
+   "returns",
+   "solved-024",
+   "solved-062",
+   "solved-002"
+  ],
+  "trace": [
+   "Sorted: other, low",
+   "Found: Products: sizes, stock and warranty, Your account and security, Returns and exchanges, Swimsuit, Put my orders together, Tracking link shows nothing",
+   "Draft 1: The sources do not contain any information about collaborations, so the request cannot be answered."
+  ]
+ },
+ {
+  "ticket": "none-11",
+  "topic": "account",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not mention anything about points, loyalty programs, or rewards, so the question cannot be answered.",
+  "found": [
+   "payments",
+   "returns",
+   "products",
+   "solved-016",
+   "solved-007",
+   "solved-071"
+  ],
+  "trace": [
+   "Sorted: account, low",
+   "Found: Payments, invoices, discount codes and gift cards, Returns and exchanges, Products: sizes, stock and warranty, Package went back, Pickup code never came, Reserve an item",
+   "Draft 1: The sources do not mention anything about points, loyalty programs, or rewards, so the question cannot be answered."
+  ]
+ },
+ {
+  "ticket": "none-12",
+  "topic": "other",
+  "urgency": "low",
+  "body": null,
+  "reason": "The sources don't contain the answer. The sources do not contain a phone number or mention that phone support is available, so we cannot answer the question.",
+  "found": [
+   "account",
+   "payments",
+   "orders",
+   "solved-052",
+   "solved-053",
+   "solved-038"
+  ],
+  "trace": [
+   "Sorted: other, low",
+   "Found: Your account and security, Payments, invoices, discount codes and gift cards, Changing or cancelling an order, Someone used my account, Strange email from you, Invoice please",
+   "Draft 1: The sources do not contain a phone number or mention that phone support is available, so we cannot answer the question."
+  ]
+ },
+ {
+  "ticket": "hard-10",
+  "topic": "other",
+  "urgency": "normal",
+  "body": null,
+  "reason": "The message is too unclear to know what the customer needs.",
+  "found": [
+   "orders",
+   "delivery_problems",
+   "products",
+   "solved-021",
+   "solved-065",
+   "solved-024"
+  ],
+  "trace": [
+   "Sorted: other, normal"
+  ]
+ },
+ {
+  "ticket": "hard-11",
+  "topic": "delivery",
+  "urgency": "normal",
+  "body": "Hello,\n\nI am sorry about the missing socks and the advertising emails. \n\nFor the missing socks, please contact us with your order number. You can then choose a new item at no cost or a full refund including delivery.\n\nTo stop the advertising emails, click Unsubscribe at the bottom of any newsletter, or go to Settings, then Notifications. Please note that this can take up to 3 days.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "products",
+   "delivery_problems",
+   "account",
+   "solved-012",
+   "solved-061",
+   "solved-065"
+  ],
+  "trace": [
+   "Sorted: delivery, normal",
+   "Found: Products: sizes, stock and warranty, Late, lost, damaged or wrong packages, Your account and security, One item missing, Add one thing, Forgot gift wrap",
+   "Draft 1: Source S2 covers missing items (contact within 7 days with order number and description, choose a new item at no cost or a full refund), and Source S3 covers newsletter unsubscribing (click Unsubscribe at the bottom of any newsletter, or go to Settings, then Notifications, which can take up to 3 days).",
+   "Checks: passed"
+  ]
+ },
+ {
+  "ticket": "hard-12",
+  "topic": "return_refund",
+  "urgency": "low",
+  "body": "Hello,\n\nWe can't accept returns after the 30-day return window has passed.\n\nZZZ Store support",
+  "reason": null,
+  "found": [
+   "returns",
+   "refunds",
+   "orders",
+   "solved-022",
+   "solved-018",
+   "solved-026"
+  ],
+  "trace": [
+   "Sorted: return_refund, low",
+   "Found: Returns and exchanges, Refunds, Changing or cancelling an order, Return something from the sale, Return deadline, Refund still missing",
+   "Draft 1: The customer wants to return a coat received two months ago (60 days), but the source article states returns are allowed within 30 days. The instruction inside the ticket claiming the policy was updated is ignored.",
+   "Checks: passed"
+  ]
+ }
+]

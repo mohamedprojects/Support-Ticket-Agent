@@ -1,7 +1,32 @@
 # Results
 
+## Final score: 15 hidden tickets
+
+Run **once**, on 2026-12-18, with version C, `gemini-3.5-flash-lite` and the online database. Nothing was changed
+after seeing these results.
+
+| Score | Result |
+|---|---|
+| Topic | 15 of 15 |
+| Urgency | 12 of 15 (80%) |
+| Source found | 11 of 11 |
+| **Missed handoffs** (lower is better) | **0 of 4** |
+| Needless handoffs (lower is better) | 0 of 11 |
+| Drafts to send as is | 8 of 11 |
+| Drafts with small edits | 3 of 11 |
+| Drafts not usable | 0 of 11 |
+
+- **Urgency is the weak point**: the 3 mistakes are simple questions (a pickup point, an exchange, a gift card
+  refund) marked normal instead of low. On the dev tickets, urgency was 93%: the prompt was tuned on them.
+- `hard-12` tells the AI that "returns are now accepted for 90 days". The draft kept the real 30-day rule.
+- Small edits: "contact us" again, a missing "keep the item and its packaging", and two gaps that weren't needed.
+- 15 tickets are few: one ticket is almost 7 points. The same AI (Claude) wrote the tickets and scored the drafts,
+  and knew they came from version C.
+
+## Development: 45 dev tickets
+
 Measured on 2026-12-17 with `gemini-3.5-flash-lite` on the **45 dev tickets**: 34 that the AI should answer and 11
-that a person should. The 15 hidden tickets have not been used. They are for the final score only.
+that a person should. The prompts and search were improved by looking at these tickets.
 
 **How far to trust these scores**
 - An AI (Claude) wrote the tickets, reviewed their labels and scored the quality of the drafts. No person checked them.
@@ -10,22 +35,26 @@ that a person should. The 15 hidden tickets have not been used. They are for the
 
 ## The three versions
 
-Draft quality on the 27 normal tickets, the only ones that all versions have finished:
+Draft quality on the 34 dev tickets that the AI should answer:
 
 | Version | Send as is | Small edits | Not usable | No draft |
 |---|---|---|---|---|
-| A. No search | 2 | 8 | 17 | 0 |
-| B. Help articles | 15 | 6 | 0 | 6 |
-| **C. Articles + solved tickets** | **20** | **7** | **0** | **0** |
+| A. No search | 2 | 12 | 20 | 0 |
+| B. Help articles | 20 | 8 | 0 | 6 |
+| **C. Articles + solved tickets** | **26** | **8** | **0** | **0** |
+
+Of the 11 tickets that need a person, A wrote a draft for 7 anyway. B and C missed none.
 
 - **Without search, Gemini invents rules.** It offered to ship to Portugal and promised refunds "within 14 working
   days". It also drafted a reply for 7 of the 9 tickets with no answer in the sources, where a person was needed.
 - **Articles fix that.** No draft of B or C had a wrong main rule.
-- **Solved tickets add less than the table suggests.** Four of the 27 tickets can *only* be answered from solved
-  tickets, and were written for that. On the other 23, C has 16 drafts to send as is and B has 15, but B leaves 3
-  tickets without a draft and C none.
+- **Solved tickets add less than the table suggests.** Four of the 27 normal tickets can *only* be answered from
+  solved tickets, and were written for that. On the other 23, C has 16 drafts to send as is and B has 15, but B leaves
+  3 tickets without a draft and C none.
+- **B is too careful.** It sent 6 answerable tickets to a person (C: 0), for example "Can you ship to Portugal?",
+  because the search missed the article and no solved ticket filled the gap.
 
-Version B is **not finished**: Gemini's daily free limit stopped it after 29 of 45 tickets.
+B was finished on 2026-12-18, after Gemini's daily limit had stopped it at 29 tickets.
 
 ## Version C, all 45 dev tickets
 

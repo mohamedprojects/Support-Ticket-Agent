@@ -1,3 +1,4 @@
+import os
 from functools import lru_cache
 from pathlib import Path
 
@@ -26,9 +27,29 @@ class Settings(BaseSettings):
     groq_model: str = "openai/gpt-oss-120b"
     groq_calls_per_minute: int = 8
 
+    # --- step 8: the online project. Used only when USE_ONLINE=1 ---
+    online_database_url: str = ""
+    online_supabase_url: str = ""
+    online_supabase_secret_key: str = ""
+
     model_config = SettingsConfigDict(env_file=BASE_DIR / ".env", extra="ignore")
+
+
+def use_online() -> bool:
+    return os.environ.get("USE_ONLINE") == "1"
 
 
 @lru_cache
 def get_settings() -> Settings:
-    return Settings()
+    """The local project, or the online one when the environment variable USE_ONLINE is 1."""
+    settings = Settings()
+    if not use_online():
+        return settings
+    online = {
+        "database_url": settings.online_database_url,
+        "supabase_url": settings.online_supabase_url,
+        "supabase_secret_key": settings.online_supabase_secret_key,
+    }
+    if missing := [f"ONLINE_{name.upper()}" for name, value in online.items() if not value]:
+        raise SystemExit(f"USE_ONLINE=1, but these are empty in .env: {', '.join(missing)}")
+    return settings.model_copy(update=online)

@@ -3,7 +3,7 @@
 
 BEGIN;
 CREATE EXTENSION IF NOT EXISTS pgtap WITH SCHEMA extensions;
-SELECT plan(46);
+SELECT plan(55);
 
 -- ---------- Test data ----------
 
@@ -73,6 +73,8 @@ SELECT throws_ok($$ SELECT public.send_reply(900001, 'Hi', false) $$,
     '42501', NULL, 'Visitor: can''t send a reply');
 SELECT throws_ok('SELECT public.reject_draft(900001)',
     '42501', NULL, 'Visitor: can''t reject a draft');
+SELECT throws_ok('SELECT public.ai_stats()',
+    '42501', NULL, 'Visitor: can''t see the dashboard');
 
 -- ---------- Customer: Anna ----------
 
@@ -113,6 +115,8 @@ SELECT throws_ok($$ SELECT public.send_reply(900001, 'Hi', false) $$,
     'P0001', 'Staff only', 'Customer: can''t send a reply');
 SELECT throws_ok('SELECT public.reject_draft(900001)',
     'P0001', 'Staff only', 'Customer: can''t reject a draft');
+SELECT throws_ok('SELECT public.ai_stats()',
+    'P0001', 'Staff only', 'Customer: can''t see the dashboard');
 SELECT throws_ok('SELECT * FROM pgmq.q_ticket_jobs',
     '42501', NULL, 'Customer: can''t read the job queue');
 
@@ -171,6 +175,37 @@ SELECT results_eq(
     $$ SELECT (message->>'ticket_id')::bigint FROM pgmq.q_ticket_jobs
        WHERE message->>'type' = 'learn' AND (message->>'ticket_id')::bigint BETWEEN 900001 AND 900005 $$,
     ARRAY[900001]::bigint[], 'Only replies marked as examples are learned');
+
+-- ---------- Dashboard ----------
+
+-- Only the test tickets, so the numbers don't depend on other data. Cancelled at the end like everything else.
+DELETE FROM public.ticket WHERE id NOT BETWEEN 900001 AND 900005;
+UPDATE public.draft SET topic = 'delivery' WHERE ticket_id IN (900001, 900004);
+UPDATE public.draft SET topic = 'payment', urgency = 'high' WHERE ticket_id = 900005;
+INSERT INTO public.draft (ticket_id, topic, body, reason) VALUES (900003, 'product', NULL, 'No source answers it');
+UPDATE public.ticket SET created_at = now() - interval '10 days' WHERE id = 900003;
+
+SET LOCAL ROLE authenticated;
+SET LOCAL request.jwt.claims = '{"role": "authenticated", "sub": "00000000-0000-0000-0000-00000000000c"}';
+
+SELECT is(
+    public.ai_stats() - 'topics' - 'urgency' - 'median_seconds_to_draft' - 'median_seconds_to_reply',
+    '{"tickets": 5, "answered": 3, "working": 1, "drafts": 3, "handed_off": 1,
+      "approved": 1, "edited": 1, "rejected": 1, "pending": 0, "learned": 0}'::jsonb,
+    'Dashboard: counts each kind of ticket and decision');
+SELECT is(public.ai_stats()->'urgency', '{"high": 1, "normal": 0, "low": 0}'::jsonb,
+    'Dashboard: counts each urgency');
+SELECT is(
+    public.ai_stats()->'topics'->0,
+    '{"topic": "delivery", "tickets": 2, "drafts": 2, "handed_off": 0, "approved": 1, "edited": 1, "rejected": 0}'::jsonb,
+    'Dashboard: the topic with the most tickets comes first');
+SELECT is(jsonb_array_length(public.ai_stats()->'topics'), 4,
+    'Dashboard: one row per topic, and one for tickets not sorted yet');
+SELECT is((public.ai_stats(7)->>'tickets')::int, 4, 'Dashboard: a period leaves older tickets out');
+SELECT throws_ok('SELECT public.ai_stats(0)',
+    'P0001', 'The period must be at least one day', 'Dashboard: refuses an empty period');
+SELECT ok((public.ai_stats()->>'median_seconds_to_reply')::numeric >= 0,
+    'Dashboard: measures the time to reply');
 
 SELECT * FROM finish();
 ROLLBACK;

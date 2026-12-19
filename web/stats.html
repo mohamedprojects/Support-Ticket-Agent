@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Only our own scripts, and only connections to Supabase -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src http://127.0.0.1:54321 ws://127.0.0.1:54321 https://YOUR-PROJECT.supabase.co wss://YOUR-PROJECT.supabase.co; form-action 'self'; base-uri 'none'">
+  <title>Dashboard · ZZZ Store staff</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/supabase.js" defer></script>
+  <script src="js/stats.js" type="module"></script>
+</head>
+<body class="stats" hidden>
+<header class="bar">
+  <p class="brand">ZZZ Store <span>Staff</span></p>
+  <div class="links">
+    <a href="staff.html">Tickets</a>
+    <a href="stats.html" aria-current="page">Dashboard</a>
+    <button type="button" id="logout" class="quiet">Log out</button>
+  </div>
+</header>
+<p id="offline" class="offline" role="status" hidden>Live updates are off. Trying to reconnect…</p>
+<main>
+  <div class="stats-head">
+    <div>
+      <h1>How is the AI doing?</h1>
+      <p class="small">Measured from the decisions staff make on each draft. Updates by itself.</p>
+    </div>
+    <label class="period">Period
+      <select id="period">
+        <option value="7">Last 7 days</option>
+        <option value="30" selected>Last 30 days</option>
+        <option value="">All time</option>
+      </select>
+    </label>
+  </div>
+  <p id="message" class="message" role="status"></p>
+
+  <div id="content" hidden>
+    <section class="tiles" aria-label="Main numbers">
+      <div class="tile"><p class="small">Tickets</p><p class="big" id="tickets"></p><p class="small" id="tickets-note"></p></div>
+      <div class="tile"><p class="small">Drafted by the AI</p><p class="big" id="drafted"></p><p class="small" id="drafted-note"></p></div>
+      <div class="tile"><p class="small">Drafts sent without changes</p><p class="big" id="as-is"></p><p class="small" id="as-is-note"></p></div>
+      <div class="tile"><p class="small">Typical time to a draft</p><p class="big" id="to-draft"></p><p class="small">Median, from ticket to draft</p></div>
+      <div class="tile"><p class="small">Typical time to a reply</p><p class="big" id="to-reply"></p><p class="small">Median, from ticket to reply</p></div>
+      <div class="tile"><p class="small">Replies learned as examples</p><p class="big" id="learned"></p><p class="small">They help future drafts</p></div>
+    </section>
+
+    <section class="panel" aria-labelledby="decisions-title">
+      <h2 id="decisions-title">What staff did with the drafts</h2>
+      <div id="decision-bar" class="split" role="img"></div>
+      <ul id="decision-legend" class="legend"></ul>
+    </section>
+
+    <section class="panel" aria-labelledby="topics-title">
+      <h2 id="topics-title">By topic</h2>
+      <p class="small">Topics where drafts are often edited or rejected show where the AI needs help.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Topic</th><th scope="col">Tickets</th><th scope="col">Drafts</th>
+              <th scope="col">To a person</th><th scope="col">Sent as is</th><th scope="col">Edited</th>
+              <th scope="col">Rejected</th><th scope="col">Sent as is, of decided</th>
+            </tr>
+          </thead>
+          <tbody id="topics"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="urgency-title">
+      <h2 id="urgency-title">Urgency chosen by the AI</h2>
+      <ul id="urgency" class="legend"></ul>
+    </section>
+  </div>
+</main>
+</body>
+</html>

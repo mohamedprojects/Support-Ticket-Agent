@@ -1,12 +1,11 @@
-// The address and public key of each Supabase project.
-// These keys are meant to be public: the access rules in the database protect the data.
-const PROJECTS = {
-  // Supabase's standard values for a project on your own PC
-  local: { url: "http://127.0.0.1:54321", key: "sb_publishable_ACJWlzQHlZjBrEguHvfOxg_3BJgxAaH" },
-  online: { url: "https://YOUR-PROJECT.supabase.co", key: "sb_publishable_YOUR-KEY" },
-};
+// The pages use the database on your own PC, unless js/online.js exists.
+// To use an online project, copy js/online.example.js to js/online.js and fill it in. Git ignores that file.
+// Start the worker for the same database (see README).
 
-// Write "local" here to use the database on your PC. Start the worker the same way (see README).
-const { url, key } = PROJECTS.online;
-export const SUPABASE_URL = url;
-export const SUPABASE_KEY = key;
+// Supabase's standard values for a project on your own PC
+const LOCAL = { url: "http://127.0.0.1:54321", key: "sb_publishable_ACJWlzQHlZjBrEguHvfOxg_3BJgxAaH" };
+
+// A missing file shows one 404 line in the browser's console: that is normal
+const online = await import("./online.js").catch(() => null);
+
+export const { url: SUPABASE_URL, key: SUPABASE_KEY } = online?.USE_ONLINE ? online : LOCAL;

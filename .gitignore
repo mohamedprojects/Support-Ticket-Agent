@@ -2,6 +2,8 @@
 .env
 .env.*
 !.env.example
+# Address and key of the online project, for the pages
+web/js/online.js
 
 # Python
 venv/

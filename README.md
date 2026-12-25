@@ -171,10 +171,7 @@ tickets.
    venv\Scripts\python -m scripts.create_demo_users
    ```
 
-5. **Point the pages at your PC.** In [web/js/config.js](web/js/config.js), change `PROJECTS.online` to
-   `PROJECTS.local`. The online project in that file is the author's, and it doesn't accept new users.
-
-6. **Start the worker and the pages,** each in its own terminal:
+5. **Start the worker and the pages,** each in its own terminal:
 
    ```powershell
    venv\Scripts\python -m worker.main
@@ -184,7 +181,7 @@ tickets.
    python -m http.server 3000 --bind 127.0.0.1 --directory web
    ```
 
-7. Open http://127.0.0.1:3000. Log in as `customer1@example.com` in one window and as `staff@example.com` in a
+6. Open http://127.0.0.1:3000. Log in as `customer1@example.com` in one window and as `staff@example.com` in a
    private window, both with your `DEMO_PASSWORD`. Send a ticket: its draft appears on the staff page after a few
    seconds.
 
@@ -217,8 +214,9 @@ The database can run on the Supabase free plan. The worker still runs on your PC
    $env:USE_ONLINE="1"; venv\Scripts\python -m scripts.load_data; venv\Scripts\python -m scripts.create_demo_users
    ```
 
-4. In [web/js/config.js](web/js/config.js), put your project's address and publishable key under `online`. Add the
-   address to `connect-src` in the three HTML files, once with `https://` and once with `wss://`.
+4. Copy [web/js/online.example.js](web/js/online.example.js) to `web/js/online.js`, and fill in your project's address
+   and publishable key. Git ignores the copy. The pages then use the online project; set `USE_ONLINE` to `false` in
+   that file to go back to your PC.
 5. Start the worker with `$env:USE_ONLINE="1"` in front, as in step 3.
 
 The free plan pauses a project after about a week with little use. Resume it from the dashboard before a demo.

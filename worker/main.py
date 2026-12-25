@@ -10,7 +10,7 @@ import time
 
 import psycopg
 
-from worker.config import get_settings
+from worker.config import LOCAL_HOSTS, get_settings
 from worker.embeddings import get_model
 from worker.graph import build_graph, run
 from worker.jobs import handle_next, learn_next
@@ -23,8 +23,16 @@ WAIT = 2  # seconds between two looks at an empty queue
 RECONNECT_AFTER = 5
 
 
+def describe(host: str) -> str:
+    """Says which database is used, so tickets never wait in the other one unnoticed."""
+    if host in LOCAL_HOSTS:
+        return f"LOCAL database ({host}). For the online one, start with USE_ONLINE=1."
+    return f"ONLINE database ({host})."
+
+
 def work(llm) -> None:
     with psycopg.connect(get_settings().database_url) as conn:
+        log.info("Connected to the %s", describe(conn.info.host))
 
         def find(text: str):
             found = search(conn, text)

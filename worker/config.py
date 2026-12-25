@@ -5,6 +5,7 @@ from pathlib import Path
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 BASE_DIR = Path(__file__).resolve().parents[1]  # project root
+LOCAL_HOSTS = ("127.0.0.1", "localhost")
 
 
 class Settings(BaseSettings):

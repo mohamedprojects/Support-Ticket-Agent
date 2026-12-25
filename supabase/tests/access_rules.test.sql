@@ -3,7 +3,7 @@
 
 BEGIN;
 CREATE EXTENSION IF NOT EXISTS pgtap WITH SCHEMA extensions;
-SELECT plan(55);
+SELECT plan(61);
 
 -- ---------- Test data ----------
 
@@ -206,6 +206,28 @@ SELECT throws_ok('SELECT public.ai_stats(0)',
     'P0001', 'The period must be at least one day', 'Dashboard: refuses an empty period');
 SELECT ok((public.ai_stats()->>'median_seconds_to_reply')::numeric >= 0,
     'Dashboard: measures the time to reply');
+
+-- ---------- Filled gaps ----------
+
+RESET ROLE;
+
+SELECT ok(private.only_gaps_filled('It costs €5 (or more). [[date]], [[name]]!', 'It costs €5 (or more). 3 May, Tom!'),
+    'Gaps: filling every gap is not an edit');
+SELECT ok(private.only_gaps_filled('No gap. Really?', 'No gap. Really?'), 'Gaps: an unchanged draft is not an edit');
+SELECT ok(NOT private.only_gaps_filled('Sent on [[date]]. Bye.', 'Sent on 3 May. Goodbye.'),
+    'Gaps: changing the text around a gap is an edit');
+SELECT ok(NOT private.only_gaps_filled('Sent on [[date]]. Bye.', E'Sent on 3 May.\nWe are sorry. Bye.'),
+    'Gaps: adding a line is an edit');
+SELECT ok(NOT private.only_gaps_filled('No gap. Really?', 'No gap, Really'),
+    'Gaps: signs such as . and ? are compared as text');
+
+INSERT INTO public.ticket (id, customer_id, subject, body, status) OVERRIDING SYSTEM VALUE VALUES
+    (900006, '00000000-0000-0000-0000-00000000000a', 'Tracking', 'Where is my order?', 'ready');
+INSERT INTO public.draft (ticket_id, body) VALUES (900006, 'Your order is [[check the status]].');
+SET LOCAL ROLE authenticated;
+SELECT public.send_reply(900006, 'Your order is on its way.', false);
+SELECT is((SELECT decision FROM public.draft WHERE ticket_id = 900006), 'approved',
+    'Staff: a reply with only its gaps filled counts as sent as is');
 
 SELECT * FROM finish();
 ROLLBACK;
